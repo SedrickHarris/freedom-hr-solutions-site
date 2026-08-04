@@ -16,7 +16,7 @@ const trustItems = [
  */
 export function TrustBar() {
   return (
-    <Section tone="muted" className="border-y border-border py-4 sm:py-5">
+    <Section tone="muted" className="border-y border-border py-5 sm:py-6">
       <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm font-medium text-body sm:flex-nowrap">
         {trustItems.map((item, index) => (
           <Reveal key={item.label} index={index} className="flex items-center gap-x-8">

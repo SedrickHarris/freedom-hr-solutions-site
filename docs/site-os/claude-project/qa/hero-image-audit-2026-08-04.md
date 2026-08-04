@@ -2,6 +2,105 @@
 
 Read-only audit. No data files, components, or images were modified.
 
+> **Status: CLOSED.** All 58 gaps found by this audit have been fixed across
+> three commits. See the Resolution Summary immediately below. Everything from
+> "Method" onward is the original 2026-08-04 audit, preserved unchanged as the
+> historical record, with a "Resolved In" column added to the Missing Images
+> table. Route statuses in the Full Coverage Table reflect the state **as
+> audited on 2026-08-04**, not the current state.
+
+---
+
+## Resolution Summary
+
+**Final status: 0 routes on the brand-gradient fallback** (down from 58
+originally missing). Verified by rescanning every built route in `/out` for
+`bg-brand-gradient` in the hero section.
+
+### Fix commits, in order
+
+| Commit | Closed | Type change required |
+|---|---|---|
+| `f03e319` | 10 partner pages | Added `heroImage?` to the `Partner` interface; `partners.ts` had no image field on any entry |
+| `a712017` | 28 hand-written `who-we-help/*/*` subpages | None. Literal `backgroundImage` prop added inline per page |
+| `cb3ee83` | Remaining 20: 5 index pages, 12 blog category pages, 3 audienceServicePages | Added `heroImage?` to `BlogCategory` and to `AudienceServicePage`. Index pages needed no type change (literal props) |
+
+Three of the five root causes in the table below were data-model gaps: the
+`Partner`, `BlogCategory`, and `AudienceServicePage` interfaces each had no
+image field at all, so those pages could not have carried a hero image without
+a type change first.
+
+### Final route accounting
+
+| Bucket | Count |
+|---|---|
+| Routes rendering a hero image | **110** |
+| Routes on gradient fallback | **0** |
+| Correctly heroless by design | **7** |
+| **Total built routes** | **117** |
+
+The 7 heroless routes are not defects: 3 blog posts (`BlogPostTemplate` renders
+no hero section), `/privacy-policy/` and `/thank-you/` (both open with
+`<Section>` + `<h1>` by template design), plus `/404/` and `/_not-found/`
+(Next.js build artifacts).
+
+### Reconciling 115 against 117
+
+The original audit counted 115 filesystem-reachable routes. The closing scan
+counted 117 built routes. The difference is `/404/` and `/_not-found/`, which
+are emitted by the build but are not source-authored pages. No content route
+was added or removed during the fix passes; correspondingly, the heroless
+bucket moves from 5 (original) to 7 (current) for the same reason.
+
+## Known Follow-Ups (Not Blocking)
+
+Four items surfaced during the fix passes. None blocks the closure above; all
+are recorded here so they are not lost.
+
+### 1. 13 near-duplicate image file pairs
+
+The same 13 photos exist twice on disk: once under `/images/heroes/` and once
+under `/images/services/` or `/images/audiences/`. Both copies are 1672x941;
+they are different re-encodes of the same image, not different crops (byte
+sizes differ by a few KB). The `heroes/` copies are consumed by the
+`HomepageHero` rotation; the other copies are what the fix passes wired into
+page heroes. Net effect: those photos now ship twice and appear both in the
+homepage rotation and on other pages.
+
+A dedupe pass would have to edit `HomepageHero.tsx` to repoint its rotation,
+which was deliberately kept out of scope for image-wiring-only commits. These
+are the same 13 files listed in "Unused Hero Assets" at the bottom of this
+document, which is why that section's "unused" framing is now historical.
+
+### 2. Image reuse density
+
+Topic-exact reuse was the approved sourcing strategy once the supply of
+unreferenced hero-grade images ran out (only 4 remained against 48 routes
+needing one). Consequence: some images now appear on 3-4 routes each. The ACA
+reporting hero and the employee handbook hero are the densest. Not a defect,
+and invisible behind the hero's 60% black overlay, but worth knowing if
+visual distinctiveness per page becomes a priority.
+
+### 3. README states no AI-generated images
+
+`public/images/README.md` declares "No stock photography. No AI-generated
+images." The reused image set reads as AI-generated. This is a pre-existing
+condition of the asset library, not introduced by this work: the fix passes
+created zero new image files and only wired files already committed to the
+repo. Flagged for awareness only, since it is a content-policy question rather
+than a hero-coverage one.
+
+### 4. HR MRI template inconsistency
+
+`/who-we-help/small-businesses/hr-mri-risk-assessment/` uses a plain `<Hero>`
+with a single static image, while `/services/hr-mri-risk-assessment/` uses the
+rotating `HrMriHero` component. Both now render a photographic hero, so this is
+not an image gap; it is a template-choice inconsistency between two pages on
+the same subject. Unifying them would be a component change, so it was left
+unresolved.
+
+---
+
 ## Method
 
 - Enumerated every `src/app/**/page.tsx` and traced its hero rendering path
@@ -13,14 +112,22 @@ Read-only audit. No data files, components, or images were modified.
 
 ## Summary
 
-- Total routes checked: **115**
-- HAS_IMAGE: **52**
-- MISSING_IMAGE: **58**
-- BROKEN_PATH: **0**
-- No hero component rendered (not classifiable): **5**
+| Classification | Original (2026-08-04) | Current (post-fix) |
+|---|---|---|
+| Total routes checked | 115 | 117 (built routes) |
+| HAS_IMAGE | **52** | **110** |
+| MISSING_IMAGE | **58** | **0** |
+| BROKEN_PATH | **0** | **0** |
+| No hero component rendered (not classifiable) | **5** | **7** |
+
+The two-route delta in the total and in the heroless bucket is `/404/` and
+`/_not-found/`, counted by the build-output scan but not by the original
+source-file enumeration. See "Reconciling 115 against 117" above.
 
 Every image path referenced anywhere in the data files, hero components, and
 page files resolves to a real file under `public/`. There are no broken paths.
+This remained true after all three fix passes: no fix introduced a path that
+does not exist on disk.
 
 ### Root causes of the 58 misses
 
@@ -34,66 +141,66 @@ page files resolves to a real file under `public/`. There are no broken paths.
 
 ## Missing Images
 
-| Route | Data Source | Field | Notes |
-|---|---|---|---|
-| `/services/` | `src/app/services/page.tsx:79` | literal prop | `<Hero>` has no `backgroundImage` |
-| `/who-we-help/` | `src/app/who-we-help/page.tsx:153` | literal prop | `<Hero>` has no `backgroundImage` |
-| `/locations/` | `src/app/locations/page.tsx:88` | literal prop | `<Hero>` has no `backgroundImage` |
-| `/partners/` | `src/app/partners/page.tsx:84` | literal prop | `<Hero>` has no `backgroundImage` |
-| `/blog/` | `src/app/blog/page.tsx:45` | literal prop | `<Hero>` has no `backgroundImage` |
-| `/partners/adp-consulting-support/` | `src/data/partners.ts` | none | `PartnerPageTemplate.tsx:38` passes no `backgroundImage`; `Partner` has no image field |
-| `/partners/isolved-consulting-support/` | `src/data/partners.ts` | none | same as above |
-| `/partners/bamboohr-consulting-support/` | `src/data/partners.ts` | none | same as above |
-| `/partners/hibob-consulting-support/` | `src/data/partners.ts` | none | same as above |
-| `/partners/customhcm-consulting-support/` | `src/data/partners.ts` | none | same as above |
-| `/partners/legalshield-benefits-support/` | `src/data/partners.ts` | none | same as above |
-| `/partners/haniel-consulting/` | `src/data/partners.ts` | none | same as above |
-| `/partners/pursuit-pathways/` | `src/data/partners.ts` | none | same as above |
-| `/partners/champion-group-insurance/` | `src/data/partners.ts` | none | same as above |
-| `/partners/champion-insurance/` | `src/data/partners.ts` | none | same as above |
-| `/who-we-help/small-businesses/hr-compliance/` | `src/data/audienceServicePages.ts` | none | `AudienceServicePageTemplate.tsx:54` passes no `backgroundImage`; `AudienceServicePage` has no image field |
-| `/who-we-help/small-businesses/payroll-benefits-support/` | `src/data/audienceServicePages.ts` | none | same as above |
-| `/who-we-help/small-businesses/employee-handbooks/` | `src/data/audienceServicePages.ts` | none | same as above |
-| `/who-we-help/small-businesses/hr-outsourcing/` | `src/app/.../hr-outsourcing/page.tsx:164` | literal prop | inline `<Hero>`, no `backgroundImage` |
-| `/who-we-help/small-businesses/hr-technology-automation/` | `src/app/.../hr-technology-automation/page.tsx:163` | literal prop | inline `<Hero>`, no `backgroundImage` |
-| `/who-we-help/small-businesses/hr-mri-risk-assessment/` | `src/app/.../hr-mri-risk-assessment/page.tsx:226` | literal prop | inline `<Hero>` (not `HrMriHero`), no `backgroundImage` |
-| `/who-we-help/growing-businesses/hr-system-implementation/` | `src/app/.../hr-system-implementation/page.tsx:171` | literal prop | inline `<Hero>`, no `backgroundImage` |
-| `/who-we-help/growing-businesses/aca-reporting-compliance/` | `src/app/.../aca-reporting-compliance/page.tsx:139` | literal prop | inline `<Hero>`, no `backgroundImage` |
-| `/who-we-help/growing-businesses/payroll-benefits-hr-management/` | `src/app/.../payroll-benefits-hr-management/page.tsx:139` | literal prop | inline `<Hero>`, no `backgroundImage` |
-| `/who-we-help/growing-businesses/process-automation/` | `src/app/.../process-automation/page.tsx:139` | literal prop | inline `<Hero>`, no `backgroundImage` |
-| `/who-we-help/growing-businesses/system-audits/` | `src/app/.../system-audits/page.tsx:116` | literal prop | inline `<Hero>`, no `backgroundImage` |
-| `/who-we-help/multi-state-employers/aca-reporting-compliance/` | `src/app/.../aca-reporting-compliance/page.tsx:122` | literal prop | inline `<Hero>`, no `backgroundImage` |
-| `/who-we-help/multi-state-employers/payroll-compliance/` | `src/app/.../payroll-compliance/page.tsx:120` | literal prop | inline `<Hero>`, no `backgroundImage` |
-| `/who-we-help/multi-state-employers/employee-handbooks/` | `src/app/.../employee-handbooks/page.tsx:127` | literal prop | inline `<Hero>`, no `backgroundImage` |
-| `/who-we-help/multi-state-employers/hr-system-setup/` | `src/app/.../hr-system-setup/page.tsx:122` | literal prop | inline `<Hero>`, no `backgroundImage` |
-| `/who-we-help/multi-state-employers/workforce-compliance/` | `src/app/.../workforce-compliance/page.tsx:122` | literal prop | inline `<Hero>`, no `backgroundImage` |
-| `/who-we-help/benefits-administrators/open-enrollment-setup/` | `src/app/.../open-enrollment-setup/page.tsx:120` | literal prop | inline `<Hero>`, no `backgroundImage` |
-| `/who-we-help/benefits-administrators/benefits-administration-support/` | `src/app/.../benefits-administration-support/page.tsx:122` | literal prop | inline `<Hero>`, no `backgroundImage` |
-| `/who-we-help/benefits-administrators/aca-reporting/` | `src/app/.../aca-reporting/page.tsx:152` | literal prop | inline `<Hero>`, no `backgroundImage` |
-| `/who-we-help/benefits-administrators/legalshield-benefits-support/` | `src/app/.../legalshield-benefits-support/page.tsx:153` | literal prop | inline `<Hero>`, no `backgroundImage` |
-| `/who-we-help/benefits-administrators/champion-insurance/` | `src/app/.../champion-insurance/page.tsx:158` | literal prop | inline `<Hero>`, no `backgroundImage` |
-| `/who-we-help/payroll-teams/system-audits/` | `src/app/.../system-audits/page.tsx:117` | literal prop | inline `<Hero>`, no `backgroundImage` |
-| `/who-we-help/payroll-teams/multi-state-payroll-support/` | `src/app/.../multi-state-payroll-support/page.tsx:121` | literal prop | inline `<Hero>`, no `backgroundImage`; not in sitemap |
-| `/who-we-help/payroll-teams/payroll-system-support/` | `src/app/.../payroll-system-support/page.tsx:152` | literal prop | inline `<Hero>`, no `backgroundImage`; not in sitemap |
-| `/who-we-help/payroll-teams/reporting-data-insights/` | `src/app/.../reporting-data-insights/page.tsx:121` | literal prop | inline `<Hero>`, no `backgroundImage`; not in sitemap |
-| `/who-we-help/payroll-teams/technical-issue-resolution/` | `src/app/.../technical-issue-resolution/page.tsx:121` | literal prop | inline `<Hero>`, no `backgroundImage`; not in sitemap |
-| `/who-we-help/hr-teams/open-enrollment-support/` | `src/app/.../open-enrollment-support/page.tsx:163` | literal prop | inline `<Hero>`, no `backgroundImage`; not in sitemap |
-| `/who-we-help/hr-teams/reporting-data-insights/` | `src/app/.../reporting-data-insights/page.tsx:163` | literal prop | inline `<Hero>`, no `backgroundImage`; not in sitemap |
-| `/who-we-help/hr-teams/system-implementation/` | `src/app/.../system-implementation/page.tsx:164` | literal prop | inline `<Hero>`, no `backgroundImage`; not in sitemap |
-| `/who-we-help/hr-teams/technical-support/` | `src/app/.../technical-support/page.tsx:142` | literal prop | inline `<Hero>`, no `backgroundImage`; not in sitemap |
-| `/who-we-help/hr-teams/training-development/` | `src/app/.../training-development/page.tsx:142` | literal prop | inline `<Hero>`, no `backgroundImage`; not in sitemap |
-| `/blog/category/aca-reporting/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | bare `<Hero>`, no `backgroundImage` |
-| `/blog/category/hr-compliance/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above |
-| `/blog/category/payroll-systems/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above |
-| `/blog/category/benefits-administration/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above |
-| `/blog/category/hr-technology/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above |
-| `/blog/category/open-enrollment/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above |
-| `/blog/category/employee-handbooks/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above |
-| `/blog/category/workforce-compliance/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above |
-| `/blog/category/reporting-data-insights/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above |
-| `/blog/category/recruiting-onboarding/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above |
-| `/blog/category/training-development/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above |
-| `/blog/category/organizational-change-management/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above |
+| Route | Data Source | Field | Notes | Resolved In |
+|---|---|---|---|---|
+| `/services/` | `src/app/services/page.tsx:79` | literal prop | `<Hero>` has no `backgroundImage` | `cb3ee83` |
+| `/who-we-help/` | `src/app/who-we-help/page.tsx:153` | literal prop | `<Hero>` has no `backgroundImage` | `cb3ee83` |
+| `/locations/` | `src/app/locations/page.tsx:88` | literal prop | `<Hero>` has no `backgroundImage` | `cb3ee83` |
+| `/partners/` | `src/app/partners/page.tsx:84` | literal prop | `<Hero>` has no `backgroundImage` | `cb3ee83` |
+| `/blog/` | `src/app/blog/page.tsx:45` | literal prop | `<Hero>` has no `backgroundImage` | `cb3ee83` |
+| `/partners/adp-consulting-support/` | `src/data/partners.ts` | none | `PartnerPageTemplate.tsx:38` passes no `backgroundImage`; `Partner` has no image field | `f03e319` |
+| `/partners/isolved-consulting-support/` | `src/data/partners.ts` | none | same as above | `f03e319` |
+| `/partners/bamboohr-consulting-support/` | `src/data/partners.ts` | none | same as above | `f03e319` |
+| `/partners/hibob-consulting-support/` | `src/data/partners.ts` | none | same as above | `f03e319` |
+| `/partners/customhcm-consulting-support/` | `src/data/partners.ts` | none | same as above | `f03e319` |
+| `/partners/legalshield-benefits-support/` | `src/data/partners.ts` | none | same as above | `f03e319` |
+| `/partners/haniel-consulting/` | `src/data/partners.ts` | none | same as above | `f03e319` |
+| `/partners/pursuit-pathways/` | `src/data/partners.ts` | none | same as above | `f03e319` |
+| `/partners/champion-group-insurance/` | `src/data/partners.ts` | none | same as above | `f03e319` |
+| `/partners/champion-insurance/` | `src/data/partners.ts` | none | same as above | `f03e319` |
+| `/who-we-help/small-businesses/hr-compliance/` | `src/data/audienceServicePages.ts` | none | `AudienceServicePageTemplate.tsx:54` passes no `backgroundImage`; `AudienceServicePage` has no image field | `cb3ee83` |
+| `/who-we-help/small-businesses/payroll-benefits-support/` | `src/data/audienceServicePages.ts` | none | same as above | `cb3ee83` |
+| `/who-we-help/small-businesses/employee-handbooks/` | `src/data/audienceServicePages.ts` | none | same as above | `cb3ee83` |
+| `/who-we-help/small-businesses/hr-outsourcing/` | `src/app/.../hr-outsourcing/page.tsx:164` | literal prop | inline `<Hero>`, no `backgroundImage` | `a712017` |
+| `/who-we-help/small-businesses/hr-technology-automation/` | `src/app/.../hr-technology-automation/page.tsx:163` | literal prop | inline `<Hero>`, no `backgroundImage` | `a712017` |
+| `/who-we-help/small-businesses/hr-mri-risk-assessment/` | `src/app/.../hr-mri-risk-assessment/page.tsx:226` | literal prop | inline `<Hero>` (not `HrMriHero`), no `backgroundImage` | `a712017` |
+| `/who-we-help/growing-businesses/hr-system-implementation/` | `src/app/.../hr-system-implementation/page.tsx:171` | literal prop | inline `<Hero>`, no `backgroundImage` | `a712017` |
+| `/who-we-help/growing-businesses/aca-reporting-compliance/` | `src/app/.../aca-reporting-compliance/page.tsx:139` | literal prop | inline `<Hero>`, no `backgroundImage` | `a712017` |
+| `/who-we-help/growing-businesses/payroll-benefits-hr-management/` | `src/app/.../payroll-benefits-hr-management/page.tsx:139` | literal prop | inline `<Hero>`, no `backgroundImage` | `a712017` |
+| `/who-we-help/growing-businesses/process-automation/` | `src/app/.../process-automation/page.tsx:139` | literal prop | inline `<Hero>`, no `backgroundImage` | `a712017` |
+| `/who-we-help/growing-businesses/system-audits/` | `src/app/.../system-audits/page.tsx:116` | literal prop | inline `<Hero>`, no `backgroundImage` | `a712017` |
+| `/who-we-help/multi-state-employers/aca-reporting-compliance/` | `src/app/.../aca-reporting-compliance/page.tsx:122` | literal prop | inline `<Hero>`, no `backgroundImage` | `a712017` |
+| `/who-we-help/multi-state-employers/payroll-compliance/` | `src/app/.../payroll-compliance/page.tsx:120` | literal prop | inline `<Hero>`, no `backgroundImage` | `a712017` |
+| `/who-we-help/multi-state-employers/employee-handbooks/` | `src/app/.../employee-handbooks/page.tsx:127` | literal prop | inline `<Hero>`, no `backgroundImage` | `a712017` |
+| `/who-we-help/multi-state-employers/hr-system-setup/` | `src/app/.../hr-system-setup/page.tsx:122` | literal prop | inline `<Hero>`, no `backgroundImage` | `a712017` |
+| `/who-we-help/multi-state-employers/workforce-compliance/` | `src/app/.../workforce-compliance/page.tsx:122` | literal prop | inline `<Hero>`, no `backgroundImage` | `a712017` |
+| `/who-we-help/benefits-administrators/open-enrollment-setup/` | `src/app/.../open-enrollment-setup/page.tsx:120` | literal prop | inline `<Hero>`, no `backgroundImage` | `a712017` |
+| `/who-we-help/benefits-administrators/benefits-administration-support/` | `src/app/.../benefits-administration-support/page.tsx:122` | literal prop | inline `<Hero>`, no `backgroundImage` | `a712017` |
+| `/who-we-help/benefits-administrators/aca-reporting/` | `src/app/.../aca-reporting/page.tsx:152` | literal prop | inline `<Hero>`, no `backgroundImage` | `a712017` |
+| `/who-we-help/benefits-administrators/legalshield-benefits-support/` | `src/app/.../legalshield-benefits-support/page.tsx:153` | literal prop | inline `<Hero>`, no `backgroundImage` | `a712017` |
+| `/who-we-help/benefits-administrators/champion-insurance/` | `src/app/.../champion-insurance/page.tsx:158` | literal prop | inline `<Hero>`, no `backgroundImage` | `a712017` |
+| `/who-we-help/payroll-teams/system-audits/` | `src/app/.../system-audits/page.tsx:117` | literal prop | inline `<Hero>`, no `backgroundImage` | `a712017` |
+| `/who-we-help/payroll-teams/multi-state-payroll-support/` | `src/app/.../multi-state-payroll-support/page.tsx:121` | literal prop | inline `<Hero>`, no `backgroundImage`; not in sitemap | `a712017` |
+| `/who-we-help/payroll-teams/payroll-system-support/` | `src/app/.../payroll-system-support/page.tsx:152` | literal prop | inline `<Hero>`, no `backgroundImage`; not in sitemap | `a712017` |
+| `/who-we-help/payroll-teams/reporting-data-insights/` | `src/app/.../reporting-data-insights/page.tsx:121` | literal prop | inline `<Hero>`, no `backgroundImage`; not in sitemap | `a712017` |
+| `/who-we-help/payroll-teams/technical-issue-resolution/` | `src/app/.../technical-issue-resolution/page.tsx:121` | literal prop | inline `<Hero>`, no `backgroundImage`; not in sitemap | `a712017` |
+| `/who-we-help/hr-teams/open-enrollment-support/` | `src/app/.../open-enrollment-support/page.tsx:163` | literal prop | inline `<Hero>`, no `backgroundImage`; not in sitemap | `a712017` |
+| `/who-we-help/hr-teams/reporting-data-insights/` | `src/app/.../reporting-data-insights/page.tsx:163` | literal prop | inline `<Hero>`, no `backgroundImage`; not in sitemap | `a712017` |
+| `/who-we-help/hr-teams/system-implementation/` | `src/app/.../system-implementation/page.tsx:164` | literal prop | inline `<Hero>`, no `backgroundImage`; not in sitemap | `a712017` |
+| `/who-we-help/hr-teams/technical-support/` | `src/app/.../technical-support/page.tsx:142` | literal prop | inline `<Hero>`, no `backgroundImage`; not in sitemap | `a712017` |
+| `/who-we-help/hr-teams/training-development/` | `src/app/.../training-development/page.tsx:142` | literal prop | inline `<Hero>`, no `backgroundImage`; not in sitemap | `a712017` |
+| `/blog/category/aca-reporting/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | bare `<Hero>`, no `backgroundImage` | `cb3ee83` |
+| `/blog/category/hr-compliance/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above | `cb3ee83` |
+| `/blog/category/payroll-systems/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above | `cb3ee83` |
+| `/blog/category/benefits-administration/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above | `cb3ee83` |
+| `/blog/category/hr-technology/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above | `cb3ee83` |
+| `/blog/category/open-enrollment/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above | `cb3ee83` |
+| `/blog/category/employee-handbooks/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above | `cb3ee83` |
+| `/blog/category/workforce-compliance/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above | `cb3ee83` |
+| `/blog/category/reporting-data-insights/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above | `cb3ee83` |
+| `/blog/category/recruiting-onboarding/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above | `cb3ee83` |
+| `/blog/category/training-development/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above | `cb3ee83` |
+| `/blog/category/organizational-change-management/` | `src/app/blog/category/[slug]/page.tsx:46` | literal prop | same as above | `cb3ee83` |
 
 ## Broken Paths
 

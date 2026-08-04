@@ -102,12 +102,20 @@ unresolved.
 ## Unresolved Items
 
 Distinct from Known Follow-Ups above: those are technical debt that can be
-actioned unilaterally. The item below is blocked pending a client decision and
-cannot be resolved by engineering alone.
+actioned unilaterally. Items here require a client decision and cannot be
+resolved by engineering alone. Rows are kept after resolution as a record,
+the same way Missing Images rows retain their original content plus a
+resolution note.
 
 | Item | Status | Needed from | Impact | Can build continue? |
 |---|---|---|---|---|
-| README (`public/images/README.md`) states "No stock photography. No AI-generated images." The current hero image library (all 125 referenced images, not only the 50 recently committed) reads as AI-generated. | AWAITING CLIENT CONFIRMATION | Sedrick / Soleil — confirm whether this policy line is still in force, or whether current image sourcing supersedes it | If the policy holds, every hero image site-wide needs replacement, not only the 50 just committed | Yes — site functions and deploys correctly either way; this affects asset sourcing only |
+| README (`public/images/README.md`) states "No stock photography. No AI-generated images." The current hero image library (all 125 referenced images, not only the 50 recently committed) reads as AI-generated. | RESOLVED | Sedrick / Soleil — confirm whether this policy line is still in force, or whether current image sourcing supersedes it | If the policy holds, every hero image site-wide needs replacement, not only the 50 just committed | Yes — site functions and deploys correctly either way; this affects asset sourcing only |
+
+**Resolved 2026-08-04** — Soleil approved AI-generated images for the
+hero/photo library. No replacement or re-shoot required. The stated Impact
+above therefore does not apply: no hero image needs replacing.
+`public/images/README.md` was updated in the same commit to reflect the
+approved policy.
 
 ---
 

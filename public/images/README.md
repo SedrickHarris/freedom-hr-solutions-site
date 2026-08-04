@@ -30,8 +30,11 @@ OG:       [page-slug].webp or default.webp
 
 ## Hard Rules
 
-No stock photography. No AI-generated images.
-No competitor imagery. No screenshots as logos.
-All images must be client-supplied or from
-official brand assets.
+No stock photography. No competitor imagery.
+No screenshots as logos.
+AI-generated images are approved for use in the
+hero and photo library (approved by Soleil Kline,
+2026-08-04).
+Aside from that library, all images must be
+client-supplied or from official brand assets.
 Partner logos require client confirmation before use.

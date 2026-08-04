@@ -30,7 +30,7 @@ export function FeatureGrid({
           variant === "card" &&
             (onDark
               ? "rounded-card border border-white/10 bg-white/5 p-6"
-              : "rounded-card border border-border bg-white p-6 shadow-sm shadow-ink/[0.03] transition-shadow hover:shadow-md hover:shadow-ink/5"),
+              : "rounded-card border border-border bg-white p-6 shadow-sm shadow-ink/[0.03] transition-[opacity,translate,box-shadow] hover:shadow-md hover:shadow-ink/5"),
           variant === "check" && "flex gap-3",
           variant === "plain" && "",
           // Hover lift reuses the Reveal wrapper's transform transition.

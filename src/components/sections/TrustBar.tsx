@@ -15,11 +15,8 @@ const trustItems = [
  * header, so it appears on every page.
  */
 export function TrustBar() {
-  // Padding uses the important modifier: Section always emits its own
-  // py-16 sm:py-20 default, and cn() is a plain join (not tailwind-merge),
-  // so an unforced py-* here loses to it on stylesheet order.
   return (
-    <Section tone="muted" className="border-y border-border py-8! sm:py-10!">
+    <Section tone="muted" className="border-y border-border py-8 sm:py-10">
       <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm font-medium text-body sm:flex-nowrap">
         {trustItems.map((item, index) => (
           <Reveal key={item.label} index={index} className="flex items-center gap-x-8">

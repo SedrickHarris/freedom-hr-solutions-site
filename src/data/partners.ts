@@ -12,6 +12,10 @@ export const partners: Partner[] = [
     slug: "adp-consulting-support",
     name: "ADP",
     category: "Payroll & HCM platform",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-payroll-benefits-system-review-table-hero.webp",
+      alt: "Employer team reviewing payroll and benefits reports during ADP system support",
+    },
     meta: {
       title: "ADP Consulting and Support | Freedom HR Solutions",
       description:
@@ -95,6 +99,10 @@ export const partners: Partner[] = [
     slug: "isolved-consulting-support",
     name: "isolved",
     category: "HCM & payroll platform",
+    heroImage: {
+      src: "/images/audiences/freedom-hr-solutions-payroll-workflow-troubleshooting-table-hero.webp",
+      alt: "Employer team troubleshooting payroll workflow data during isolved system support",
+    },
     meta: {
       title: "isolved Consulting and Support | Freedom HR Solutions",
       description:
@@ -176,6 +184,10 @@ export const partners: Partner[] = [
     slug: "bamboohr-consulting-support",
     name: "BambooHR",
     category: "HR platform",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-hr-systems-support-operations-table-hero.webp",
+      alt: "Employer team reviewing HR system dashboards during BambooHR support",
+    },
     meta: {
       title: "BambooHR Consulting and Support | Freedom HR Solutions",
       description:
@@ -257,6 +269,10 @@ export const partners: Partner[] = [
     slug: "hibob-consulting-support",
     name: "HiBob",
     category: "HR platform",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-connected-hr-workflow-strategy-session-hero.webp",
+      alt: "Employer team mapping connected HR workflows during HiBob system support",
+    },
     meta: {
       title: "HiBob Consulting and Support | Freedom HR Solutions",
       description:
@@ -330,6 +346,10 @@ export const partners: Partner[] = [
     slug: "customhcm-consulting-support",
     name: "CustomHCM",
     category: "HCM platform",
+    heroImage: {
+      src: "/images/audiences/freedom-hr-solutions-scaling-hr-operations-strategy-table-hero.webp",
+      alt: "Employer team planning HR operations growth during CustomHCM platform support",
+    },
     externalUrl: "https://www.customhcm.com",
     contactName: "Michael Migdol",
     meta: {
@@ -405,6 +425,10 @@ export const partners: Partner[] = [
     slug: "legalshield-benefits-support",
     name: "LegalShield",
     category: "Legal & voluntary benefits",
+    heroImage: {
+      src: "/images/audiences/freedom-hr-solutions-benefits-workflow-readiness-table-hero.webp",
+      alt: "Employer team reviewing voluntary benefits enrollment materials during LegalShield benefits support",
+    },
     meta: {
       title: "LegalShield Benefits Administration Support | Freedom HR Solutions",
       description:
@@ -490,6 +514,10 @@ export const partners: Partner[] = [
     slug: "haniel-consulting",
     name: "Haniel Consulting",
     category: "Business and leadership coaching partner",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-employee-lifecycle-development-workshop-hero.webp",
+      alt: "Employer leadership and employee development working session alongside Haniel Consulting coaching",
+    },
     externalUrl: "https://www.hanielconsulting.com",
     contactName: "Claudia Esser Brown, MBA",
     meta: {
@@ -561,6 +589,10 @@ export const partners: Partner[] = [
     slug: "pursuit-pathways",
     name: "PursuitPathways",
     category: "Workplace violence defensibility partner",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-hr-compliance-risk-review-table-hero.webp",
+      alt: "Employer team reviewing workplace violence prevention documentation alongside PursuitPathways support",
+    },
     externalUrl: "https://www.pursuitpathways.com",
     contactName: "Dave Miller",
     meta: {
@@ -632,6 +664,10 @@ export const partners: Partner[] = [
     slug: "champion-group-insurance",
     name: "Champion Group Insurance",
     category: "Group health and workers' compensation partner",
+    heroImage: {
+      src: "/images/audiences/freedom-hr-solutions-business-owner-hr-relief-consultation-hero.webp",
+      alt: "Advisor reviewing group health and workers compensation options with business owners for Champion Group Insurance referrals",
+    },
     externalUrl: "https://championgroupinsurance.com/",
     contactName: "Ron Filice",
     meta: {
@@ -713,6 +749,10 @@ export const partners: Partner[] = [
     slug: "champion-insurance",
     name: "Champion Insurance",
     category: "Medicare and employee benefits transition partner",
+    heroImage: {
+      src: "/images/audiences/freedom-hr-solutions-small-business-hr-foundation-review-hero.webp",
+      alt: "Advisor discussing Medicare and employee benefits transition options with employer clients for Champion Insurance referrals",
+    },
     externalUrl: "https://www.championinsurances.com",
     contactName: "Ron Filice",
     meta: {

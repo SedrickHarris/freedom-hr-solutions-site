@@ -41,6 +41,7 @@ export function PartnerPageTemplate({ partner }: { partner: Partner }) {
         description={partner.summary}
         primaryCta={primaryCta}
         secondaryCta={ctas.consultation}
+        backgroundImage={partner.heroImage}
       />
 
       <TrustBar />

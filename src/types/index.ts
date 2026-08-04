@@ -135,6 +135,12 @@ export interface Partner {
   externalUrl?: string;
   /** Optional named principal or primary contact at the partner organization. */
   contactName?: string;
+  /** Optional full-bleed hero background image for the partner page.
+      Falls back to gradient. */
+  heroImage?: {
+    src: string;
+    alt: string;
+  };
 }
 
 export type AudienceType = "role" | "company" | "industry";

@@ -125,6 +125,10 @@ export default function MultiStateEmployersAcaReportingPage() {
         description="ACA reporting applies regardless of how many states you operate in. For multi-state employers, the added complexity is data: employee eligibility, coverage offers, and hours worked may be tracked in different systems across different locations. Freedom HR Solutions helps multi-state employers confirm ALE status, organize coverage and eligibility data from multiple systems, prepare 1095-C filings, and respond to IRS notices. We provide guidance and process support, not legal or tax advice."
         primaryCta={{ label: "Request ACA Reporting Review", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-aca-reporting-consultant-service-hero.webp",
+          alt: "Multi-state employer team reviewing ACA reporting requirements",
+        }}
       />
 
       {/* TrustBar: renders as a section below the hero */}

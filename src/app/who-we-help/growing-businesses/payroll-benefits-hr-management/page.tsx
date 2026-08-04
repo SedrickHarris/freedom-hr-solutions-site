@@ -145,6 +145,10 @@ export default function GrowingBusinessesPayrollBenefitsPage() {
           href: "/request-assessment/",
         }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-payroll-benefits-hr-management-service-hero.webp",
+          alt: "Growing business team reviewing payroll and benefits HR management",
+        }}
       />
 
       <TrustBar />

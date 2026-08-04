@@ -166,6 +166,10 @@ export default function HrTeamsReportingDataInsightsPage() {
         description="HR teams spend hours pulling data that leadership still questions. We help you build the reports, dashboards, and data structures that give leaders clear visibility and your team time back."
         primaryCta={{ label: "Request Reporting Review", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-reporting-data-insights-service-hero.webp",
+          alt: "HR team reviewing workforce reporting and data insights",
+        }}
       />
 
       <TrustBar />

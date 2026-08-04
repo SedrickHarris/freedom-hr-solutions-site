@@ -125,6 +125,10 @@ export default function BenefitsAdministratorsAdminSupportPage() {
         description="Benefits administration does not stop when open enrollment closes. Eligibility changes, mid-year life events, carrier data discrepancies, and system maintenance continue through the plan year and create ongoing work that compounds when it falls behind. Freedom HR Solutions supports benefits administrators with the year-round tasks that keep benefits data accurate, carrier records aligned, and employee coverage running consistently."
         primaryCta={{ label: "Request Benefits Administration Review", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-benefits-administration-support-service-hero.webp",
+          alt: "Benefits administrators reviewing benefits administration workflows",
+        }}
       />
 
       {/* TrustBar: renders as a section below the hero */}

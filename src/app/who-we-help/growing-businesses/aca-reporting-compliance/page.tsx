@@ -145,6 +145,10 @@ export default function GrowingBusinessesAcaReportingPage() {
           href: "/request-assessment/",
         }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-aca-reporting-consultant-service-hero.webp",
+          alt: "Growing business team reviewing ACA reporting and compliance obligations",
+        }}
       />
 
       <TrustBar />

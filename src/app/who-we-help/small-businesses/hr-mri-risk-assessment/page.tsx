@@ -229,6 +229,10 @@ export default function SmallBusinessHrMriRiskAssessmentPage() {
         description="A no-cost, structured review of your HR compliance, payroll, benefits, systems, and documentation. Find out exactly where your risks are and what to address first."
         primaryCta={{ label: "Request HR MRI Assessment", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/heroes/freedom-hr-solutions-hr-mri-risk-assessment-editorial-hero.webp",
+          alt: "Small business owners reviewing HR MRI risk assessment findings",
+        }}
       />
 
       <TrustBar />

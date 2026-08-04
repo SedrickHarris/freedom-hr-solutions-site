@@ -145,6 +145,10 @@ export default function HrTeamsTrainingDevelopmentPage() {
         description="Support for HR teams designing employee training programs, building manager development structures, and creating compliance training that is consistent and documented."
         primaryCta={{ label: "Request Training Support", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-training-development-programs-service-hero.webp",
+          alt: "HR team planning training and development programs",
+        }}
       />
 
       <TrustBar />

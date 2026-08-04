@@ -124,6 +124,10 @@ export default function PayrollTeamsMultiStatePayrollSupportPage() {
         description="Running payroll in multiple states means different withholding rules, SUI rates, and filing requirements for every jurisdiction you operate in. We help payroll teams get the configuration right, reduce errors that come from state-specific setup gaps, and keep multi-state payroll running accurately cycle over cycle."
         primaryCta={{ label: "Request Multi-State Payroll Review", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-multi-state-payroll-support-service-hero.webp",
+          alt: "Payroll team coordinating multi-state payroll support",
+        }}
       />
 
       <TrustBar />

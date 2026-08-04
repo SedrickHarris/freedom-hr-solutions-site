@@ -166,6 +166,10 @@ export default function SmallBusinessHrTechnologyAutomationPage() {
         description="HR system setup, configuration, workflow automation, and ongoing technology support for small businesses that do not have an internal IT or HR technology team."
         primaryCta={{ label: "Request HR Technology Review", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-hr-technology-automation-hub-hero.webp",
+          alt: "Small business team implementing HR technology and automation",
+        }}
       />
 
       <TrustBar />

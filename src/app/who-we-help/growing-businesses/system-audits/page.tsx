@@ -119,6 +119,10 @@ export default function GrowingBusinessesSystemAuditsPage() {
         description="Growing businesses often inherit HR system configurations that were set up for a smaller team and never revisited. As headcount climbs, those settings create recurring payroll errors, reporting gaps, and workflow bottlenecks that are hard to diagnose without a structured review. Freedom HR Solutions audits your HR, payroll, and benefits system configuration, data quality, and workflows to surface what is misconfigured, what is missing, and what to fix first."
         primaryCta={{ label: "Request System Review", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-system-audits-improvements-service-hero.webp",
+          alt: "Growing business team reviewing HR system audit findings",
+        }}
       />
 
       {/* TrustBar: renders as a section below the hero */}

@@ -130,6 +130,10 @@ export default function MultiStateEmployersEmployeeHandbooksPage() {
         description="Freedom HR Solutions helps multi-state employers build, update, and maintain employee handbooks that account for the policy differences across every state where you have employees."
         primaryCta={{ label: "Request Handbook Review", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-employee-handbook-creation-management-service-hero.webp",
+          alt: "Multi-state employer team reviewing employee handbook policies",
+        }}
       />
 
       {/* TrustBar: renders as a section below the hero */}

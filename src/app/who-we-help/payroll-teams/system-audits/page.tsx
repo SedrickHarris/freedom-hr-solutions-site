@@ -120,6 +120,10 @@ export default function PayrollTeamsSystemAuditsPage() {
         description="Recurring payroll errors rarely come from the software. They come from configuration that was set up once and never revisited. Freedom HR Solutions works with payroll teams to conduct a structured review of payroll system setup, deduction logic, tax configuration, and workflow gaps, then delivers a prioritized list of what to fix and in what order."
         primaryCta={{ label: "Request Payroll System Review", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-system-audits-improvements-service-hero.webp",
+          alt: "Payroll team reviewing payroll system audit findings",
+        }}
       />
 
       {/* TrustBar: renders as a section below the hero */}

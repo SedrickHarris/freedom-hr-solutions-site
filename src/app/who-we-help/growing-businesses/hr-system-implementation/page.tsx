@@ -174,6 +174,10 @@ export default function GrowingBusinessHrSystemImplementationPage() {
         description="Expert HRIS implementation support for businesses that have outgrown their current HR or payroll system. From vendor selection and configuration through data migration, testing, and go-live."
         primaryCta={{ label: "Request System Review", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-system-setup-implementation-service-hero.webp",
+          alt: "Growing business team planning an HR system implementation",
+        }}
       />
 
       <TrustBar />

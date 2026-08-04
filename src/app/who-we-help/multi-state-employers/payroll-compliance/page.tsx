@@ -123,6 +123,10 @@ export default function MultiStateEmployersPayrollCompliancePage() {
         description="Every new state adds payroll registration requirements, withholding rules, and configuration decisions that compound if they are not set up correctly the first time. Multi-state employers often discover payroll compliance gaps through recurring errors, reports that do not reconcile, or inconsistencies between locations that are hard to trace back to a source. Freedom HR Solutions helps multi-state employers configure payroll systems for each state, organize workflows across locations, identify the root cause of recurring errors, and build more consistent payroll processes as the workforce grows."
         primaryCta={{ label: "Request Payroll Compliance Review", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-multi-state-payroll-support-service-hero.webp",
+          alt: "Multi-state employer team reviewing multi-state payroll compliance",
+        }}
       />
 
       {/* TrustBar: renders as a section below the hero */}

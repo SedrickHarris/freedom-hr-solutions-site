@@ -125,6 +125,10 @@ export default function MultiStateEmployersWorkforceCompliancePage() {
         description="Freedom HR Solutions helps multi-state employers maintain consistent workforce documentation, HR policies, and compliance monitoring so your compliance posture does not erode as you grow."
         primaryCta={{ label: "Request Compliance Review", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-workforce-compliance-monitoring-service-hero.webp",
+          alt: "Multi-state employer team monitoring workforce compliance",
+        }}
       />
 
       {/* TrustBar: renders as a section below the hero */}

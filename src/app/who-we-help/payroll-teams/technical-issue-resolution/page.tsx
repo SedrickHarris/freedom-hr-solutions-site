@@ -124,6 +124,10 @@ export default function PayrollTeamsTechnicalIssueResolutionPage() {
         description="When the same payroll errors keep coming back, the problem is almost always in the configuration. We help payroll teams diagnose the root cause, correct it at the source, and document the fix so it stays resolved."
         primaryCta={{ label: "Request Technical Support Review", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-technical-issue-resolution-service-hero.webp",
+          alt: "Payroll team resolving payroll system technical issues",
+        }}
       />
 
       <TrustBar />

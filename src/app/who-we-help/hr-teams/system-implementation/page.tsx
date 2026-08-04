@@ -167,6 +167,10 @@ export default function HrTeamsSystemImplementationPage() {
         description="Implementation projects land on HR teams that are already at capacity. We handle the configuration, migration, training, and go-live work so your team stays focused without the rollout falling through the gaps."
         primaryCta={{ label: "Request System Review", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-hris-implementation-service-hero.webp",
+          alt: "HR team working through an HRIS implementation",
+        }}
       />
 
       <TrustBar />

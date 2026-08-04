@@ -123,6 +123,10 @@ export default function BenefitsAdministratorsOpenEnrollmentSetupPage() {
         description="Open enrollment is the most time-compressed period in a benefits administrator's year. Plan year configuration, eligibility verification, employee communication, and carrier reconciliation all have to happen in a short window with little margin for error. Freedom HR Solutions works alongside benefits administrators to prepare each stage of open enrollment so the window opens on time, configuration is tested before employees start making elections, and records reconcile accurately after it closes."
         primaryCta={{ label: "Request Open Enrollment Review", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-open-enrollment-setup-service-hero.webp",
+          alt: "Benefits administrators setting up an open enrollment cycle",
+        }}
       />
 
       {/* TrustBar: renders as a section below the hero */}

@@ -159,6 +159,10 @@ export default function BenefitsAdministratorsLegalShieldPage() {
           href: "/request-assessment/",
         }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-benefits-administration-support-service-hero.webp",
+          alt: "Benefits administrators reviewing LegalShield voluntary benefits administration workflows",
+        }}
       />
 
       <TrustBar />

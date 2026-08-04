@@ -124,6 +124,10 @@ export default function PayrollTeamsReportingDataInsightsPage() {
         description="Payroll teams sit on the data finance and leadership need, but getting it into clean, reliable reports takes more work than it should. We help payroll teams build better reports, clean up data accuracy issues, and reduce the manual effort that goes into reporting every cycle."
         primaryCta={{ label: "Request Payroll Reporting Review", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-reporting-data-insights-service-hero.webp",
+          alt: "Payroll team reviewing payroll reporting and data insights",
+        }}
       />
 
       <TrustBar />

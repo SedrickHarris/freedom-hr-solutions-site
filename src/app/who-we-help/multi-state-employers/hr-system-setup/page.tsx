@@ -125,6 +125,10 @@ export default function MultiStateEmployersHrSystemSetupPage() {
         description="Freedom HR Solutions helps multi-state employers set up, configure, and align HR, payroll, and benefits systems so your technology supports your workforce across every jurisdiction."
         primaryCta={{ label: "Request System Review", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-system-setup-implementation-service-hero.webp",
+          alt: "Multi-state employer team setting up and implementing HR systems",
+        }}
       />
 
       {/* TrustBar: renders as a section below the hero */}

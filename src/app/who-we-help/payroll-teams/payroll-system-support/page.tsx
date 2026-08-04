@@ -155,6 +155,10 @@ export default function PayrollTeamsPayrollSystemSupportPage() {
         description="A reliable external resource for payroll teams managing configuration issues, recurring errors, and workflow problems across ADP, isolved, BambooHR, and other payroll platforms."
         primaryCta={{ label: "Request Payroll System Review", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/heroes/freedom-hr-solutions-payroll-benefits-hr-system-editorial-hero.webp",
+          alt: "Payroll team reviewing payroll system configuration and support",
+        }}
       />
 
       <TrustBar />

@@ -167,6 +167,10 @@ export default function BenefitsAdministratorsChampionInsurancePage() {
           label: "Learn About Champion Insurance",
           href: "/partners/champion-insurance/",
         }}
+        backgroundImage={{
+          src: "/images/heroes/freedom-hr-solutions-benefits-workflow-readiness-table-hero.webp",
+          alt: "Benefits administrators reviewing Medicare transition and benefits readiness",
+        }}
       />
 
       <TrustBar />

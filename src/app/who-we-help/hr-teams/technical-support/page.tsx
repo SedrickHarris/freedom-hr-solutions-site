@@ -145,6 +145,10 @@ export default function HrTeamsTechnicalSupportPage() {
         description="A reliable external resource for HR teams managing system issues, configuration drift, and platform troubleshooting across HR, payroll, and benefits systems."
         primaryCta={{ label: "Request Technical Support", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-ongoing-technical-support-service-hero.webp",
+          alt: "HR team receiving ongoing HR system technical support",
+        }}
       />
 
       <TrustBar />

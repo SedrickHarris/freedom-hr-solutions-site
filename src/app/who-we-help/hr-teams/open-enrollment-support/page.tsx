@@ -166,6 +166,10 @@ export default function HrTeamsOpenEnrollmentSupportPage() {
         description="Open enrollment arrives on the same date every year and it always competes with everything else on your team's plate. We handle the configuration, testing, and reconciliation work so your enrollment season runs on schedule and without avoidable errors."
         primaryCta={{ label: "Request Open Enrollment Support", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-open-enrollment-setup-service-hero.webp",
+          alt: "HR team coordinating open enrollment support",
+        }}
       />
 
       <TrustBar />

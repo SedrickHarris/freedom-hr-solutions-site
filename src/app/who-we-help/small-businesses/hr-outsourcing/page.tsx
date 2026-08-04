@@ -167,6 +167,10 @@ export default function SmallBusinessHrOutsourcingPage() {
         description="HR, payroll, benefits, compliance, and HR technology support for small businesses, without the cost of a full-time internal HR team."
         primaryCta={{ label: "Request HR MRI Assessment", href: "/request-assessment/" }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/heroes/freedom-hr-solutions-small-business-hr-foundation-review-hero.webp",
+          alt: "Small business owners reviewing outsourced HR support options",
+        }}
       />
 
       <TrustBar />

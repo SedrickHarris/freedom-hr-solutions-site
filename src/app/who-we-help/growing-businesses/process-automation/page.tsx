@@ -145,6 +145,10 @@ export default function GrowingBusinessesProcessAutomationPage() {
           href: "/request-assessment/",
         }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-streamlining-processes-service-hero.webp",
+          alt: "Growing business team streamlining and automating HR processes",
+        }}
       />
 
       <TrustBar />

@@ -158,6 +158,10 @@ export default function BenefitsAdministratorsAcaReportingPage() {
           href: "/request-assessment/",
         }}
         secondaryCta={{ label: "Schedule Consultation", href: "/contact/" }}
+        backgroundImage={{
+          src: "/images/services/freedom-hr-solutions-aca-reporting-consultant-service-hero.webp",
+          alt: "Benefits administrators reviewing ACA reporting forms and coverage data",
+        }}
       />
 
       <TrustBar />

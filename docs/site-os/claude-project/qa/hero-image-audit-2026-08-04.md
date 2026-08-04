@@ -99,6 +99,16 @@ not an image gap; it is a template-choice inconsistency between two pages on
 the same subject. Unifying them would be a component change, so it was left
 unresolved.
 
+## Unresolved Items
+
+Distinct from Known Follow-Ups above: those are technical debt that can be
+actioned unilaterally. The item below is blocked pending a client decision and
+cannot be resolved by engineering alone.
+
+| Item | Status | Needed from | Impact | Can build continue? |
+|---|---|---|---|---|
+| README (`public/images/README.md`) states "No stock photography. No AI-generated images." The current hero image library (all 125 referenced images, not only the 50 recently committed) reads as AI-generated. | AWAITING CLIENT CONFIRMATION | Sedrick / Soleil — confirm whether this policy line is still in force, or whether current image sourcing supersedes it | If the policy holds, every hero image site-wide needs replacement, not only the 50 just committed | Yes — site functions and deploys correctly either way; this affects asset sourcing only |
+
 ---
 
 ## Method

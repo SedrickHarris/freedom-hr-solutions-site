@@ -152,6 +152,8 @@ export function articleSchema(input: {
   title: string;
   description: string;
   path: string;
+  datePublished?: string;
+  dateModified?: string;
 }): Json {
   return {
     "@context": "https://schema.org",
@@ -165,6 +167,8 @@ export function articleSchema(input: {
       name: site.name,
       url: site.url,
     },
+    ...(input.datePublished ? { datePublished: input.datePublished } : {}),
+    ...(input.dateModified ? { dateModified: input.dateModified } : {}),
   };
 }
 

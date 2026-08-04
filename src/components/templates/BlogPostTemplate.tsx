@@ -89,10 +89,16 @@ export function BlogPostTemplate({ post }: { post: BlogPost }) {
 
       {post.faqs && post.faqs.length > 0 && <FaqSection faqs={post.faqs} />}
 
-      <CtaBand />
+      <CtaBand primaryCta={post.cta?.primary} secondaryCta={post.cta?.secondary} />
 
       <SchemaScript
-        schema={articleSchema({ title: post.title, description: post.meta.description, path })}
+        schema={articleSchema({
+          title: post.title,
+          description: post.meta.description,
+          path,
+          datePublished: post.datePublished,
+          dateModified: post.dateModified,
+        })}
       />
     </>
   );

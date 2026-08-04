@@ -234,6 +234,18 @@ export interface BlogPost {
   hubSlug?: string;
   relatedPostSlugs?: string[];
   published?: boolean;
+  /**
+   * Optional per-post CTA override. Falls back to CtaBand's own defaults when
+   * absent, so this stays backward compatible with existing posts.
+   */
+  cta?: {
+    primary?: Cta;
+    secondary?: Cta;
+  };
+  /** ISO 8601 publish date (e.g. "2026-06-19"). Must be a real, confirmed date. */
+  datePublished?: string;
+  /** ISO 8601 date. Set only when the content actually changes. */
+  dateModified?: string;
 }
 
 export interface ResourceCategory {

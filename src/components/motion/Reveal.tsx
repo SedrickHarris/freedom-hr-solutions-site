@@ -15,7 +15,7 @@ interface RevealProps {
 /**
  * Scroll-reveal fade-up entrance using IntersectionObserver and CSS only.
  *
- * Per the emil-kowalski-motion-design skill: transform/opacity only, fires
+ * Per the emil-kowalski-motion-design skill: opacity/translate only, fires
  * once, respects prefers-reduced-motion, and introduces no animation library.
  * Reduced-motion users and no-JS/no-IO environments render fully visible.
  */
@@ -59,7 +59,9 @@ export function Reveal({ children, index = 0, as, className }: RevealProps) {
       ref={ref}
       style={{ transitionDelay: `${delay}ms` }}
       className={cn(
-        "transition-[opacity,transform] duration-[280ms] ease-out will-change-transform motion-reduce:transition-none",
+        // translate-y-* sets the standalone `translate` property in Tailwind v4,
+        // not `transform` - the transition-property list must name it directly.
+        "transition-[opacity,translate] duration-[280ms] ease-out will-change-transform motion-reduce:transition-none",
         shown
           ? "opacity-100 translate-y-0"
           : "opacity-0 translate-y-4 motion-reduce:translate-y-0 motion-reduce:opacity-100",

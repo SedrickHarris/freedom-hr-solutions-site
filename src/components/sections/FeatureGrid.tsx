@@ -30,6 +30,10 @@ export function FeatureGrid({
           variant === "card" &&
             (onDark
               ? "rounded-card border border-white/10 bg-white/5 p-6"
+              // itemClass is merged last, so whatever transition-property it
+              // names replaces Reveal's. It therefore has to re-declare
+              // opacity+translate (Reveal's entrance) alongside its own
+              // box-shadow, or the hover shadow stops easing.
               : "rounded-card border border-border bg-white p-6 shadow-sm shadow-ink/[0.03] transition-[opacity,translate,box-shadow] hover:shadow-md hover:shadow-ink/5"),
           variant === "check" && "flex gap-3",
           variant === "plain" && "",

@@ -33,7 +33,10 @@ export function FeatureGrid({
               : "rounded-card border border-border bg-white p-6 shadow-sm shadow-ink/[0.03] transition-[opacity,translate,box-shadow] hover:shadow-md hover:shadow-ink/5"),
           variant === "check" && "flex gap-3",
           variant === "plain" && "",
-          // Hover lift reuses the Reveal wrapper's transform transition.
+          // Lift animates via the `translate` property, covered by this
+          // element's own transition-[...] above. Reveal supplies the
+          // duration and easing; itemClass is passed to it last, so its
+          // transition-property wins the merge.
           reveal && variant === "card" && "hover:-translate-y-0.5",
         );
         const inner = variant === "check" ? (

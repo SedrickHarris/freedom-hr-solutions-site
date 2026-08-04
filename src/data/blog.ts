@@ -1,18 +1,114 @@
 import type { BlogCategory, BlogPost } from "@/types";
 
 export const blogCategories: BlogCategory[] = [
-  { slug: "aca-reporting", title: "ACA Reporting", description: "Guides on ACA reporting, ALE status, IRS 1094 and 1095 forms, and penalty response." },
-  { slug: "hr-compliance", title: "HR Compliance", description: "Practical HR compliance, policy, handbook, and risk management guidance." },
-  { slug: "payroll-systems", title: "Payroll Systems", description: "Payroll platform selection, configuration, and multi-state payroll basics." },
-  { slug: "benefits-administration", title: "Benefits Administration", description: "Benefits setup, eligibility, and administration for employers." },
-  { slug: "hr-technology", title: "HR Technology", description: "HR system implementation, automation, and integration insights." },
-  { slug: "open-enrollment", title: "Open Enrollment", description: "Planning, setup, and communication for a smoother open enrollment." },
-  { slug: "employee-handbooks", title: "Employee Handbooks", description: "Creating and maintaining clear, current employee handbooks." },
-  { slug: "workforce-compliance", title: "Workforce Compliance", description: "Documentation, monitoring, and consistency across your workforce." },
-  { slug: "reporting-data-insights", title: "Reporting and Data Insights", description: "Turning HR and payroll data into useful reporting." },
-  { slug: "recruiting-onboarding", title: "Recruiting and Onboarding", description: "Hiring and onboarding processes that help new employees start strong." },
-  { slug: "training-development", title: "Training and Development", description: "Building practical training and leadership development programs." },
-  { slug: "organizational-change-management", title: "Organizational Change Management", description: "Helping teams navigate organizational and system change." },
+  {
+    slug: "aca-reporting",
+    title: "ACA Reporting",
+    description: "Guides on ACA reporting, ALE status, IRS 1094 and 1095 forms, and penalty response.",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-aca-reporting-readiness-review-hero.webp",
+      alt: "Team reviewing ACA reporting readiness and filing data",
+    },
+  },
+  {
+    slug: "hr-compliance",
+    title: "HR Compliance",
+    description: "Practical HR compliance, policy, handbook, and risk management guidance.",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-compliance-support-service-hero.webp",
+      alt: "Consultants reviewing HR compliance policies and risk areas",
+    },
+  },
+  {
+    slug: "payroll-systems",
+    title: "Payroll Systems",
+    description: "Payroll platform selection, configuration, and multi-state payroll basics.",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-payroll-benefits-system-review-table-hero.webp",
+      alt: "Team reviewing payroll system reports and configuration",
+    },
+  },
+  {
+    slug: "benefits-administration",
+    title: "Benefits Administration",
+    description: "Benefits setup, eligibility, and administration for employers.",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-benefits-administration-support-service-hero.webp",
+      alt: "Team reviewing benefits administration setup and eligibility records",
+    },
+  },
+  {
+    slug: "hr-technology",
+    title: "HR Technology",
+    description: "HR system implementation, automation, and integration insights.",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-hr-technology-automation-hub-hero.webp",
+      alt: "Team reviewing HR technology and automation dashboards",
+    },
+  },
+  {
+    slug: "open-enrollment",
+    title: "Open Enrollment",
+    description: "Planning, setup, and communication for a smoother open enrollment.",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-open-enrollment-setup-service-hero.webp",
+      alt: "Team planning an open enrollment cycle",
+    },
+  },
+  {
+    slug: "employee-handbooks",
+    title: "Employee Handbooks",
+    description: "Creating and maintaining clear, current employee handbooks.",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-employee-handbook-creation-management-service-hero.webp",
+      alt: "HR consultant reviewing an employee handbook draft",
+    },
+  },
+  {
+    slug: "workforce-compliance",
+    title: "Workforce Compliance",
+    description: "Documentation, monitoring, and consistency across your workforce.",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-workforce-compliance-monitoring-service-hero.webp",
+      alt: "Team monitoring workforce compliance documentation",
+    },
+  },
+  {
+    slug: "reporting-data-insights",
+    title: "Reporting and Data Insights",
+    description: "Turning HR and payroll data into useful reporting.",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-reporting-data-insights-service-hero.webp",
+      alt: "Team reviewing HR and payroll reporting dashboards",
+    },
+  },
+  {
+    slug: "recruiting-onboarding",
+    title: "Recruiting and Onboarding",
+    description: "Hiring and onboarding processes that help new employees start strong.",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-recruiting-onboarding-solutions-service-hero.webp",
+      alt: "Team reviewing recruiting and onboarding process design",
+    },
+  },
+  {
+    slug: "training-development",
+    title: "Training and Development",
+    description: "Building practical training and leadership development programs.",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-training-development-programs-service-hero.webp",
+      alt: "Team planning training and leadership development programs",
+    },
+  },
+  {
+    slug: "organizational-change-management",
+    title: "Organizational Change Management",
+    description: "Helping teams navigate organizational and system change.",
+    heroImage: {
+      src: "/images/heroes/freedom-hr-solutions-hr-team-capacity-strategy-session-hero.webp",
+      alt: "Team working through an organizational change and capacity strategy session",
+    },
+  },
 ];
 
 export const blogCategoriesBySlug = Object.fromEntries(blogCategories.map((c) => [c.slug, c]));

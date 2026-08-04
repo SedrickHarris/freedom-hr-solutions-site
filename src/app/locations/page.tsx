@@ -87,6 +87,10 @@ export default function LocationsHubPage() {
 
       <Hero
         eyebrow="Locations served"
+        backgroundImage={{
+          src: "/images/locations/freedom-hr-solutions-nationwide-hr-consulting-business-support-hero.webp",
+          alt: "Map of the United States showing nationwide HR consulting support from Las Vegas, Nevada",
+        }}
         title="HR, Payroll, and Compliance Consulting in Las Vegas, Nevada, and Nationwide"
         description="Freedom HR Solutions is headquartered in Las Vegas, Nevada. We support businesses across the Las Vegas Valley, statewide, and nationwide through remote consulting and HR technology support."
         primaryCta={ctas.assessment}

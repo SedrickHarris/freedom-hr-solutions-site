@@ -78,6 +78,10 @@ export default function ServicesHubPage() {
 
       <Hero
         eyebrow="Services"
+        backgroundImage={{
+          src: "/images/heroes/freedom-hr-solutions-hr-payroll-benefits-compliance-services-hero.webp",
+          alt: "Consultants reviewing an HR, payroll, benefits, and compliance service map",
+        }}
         title="HR, Payroll, Benefits, Compliance, and Technology Services"
         description="Practical HR, payroll, benefits, compliance, ACA reporting, and technology support organized into six service categories. Whether you need a single service or ongoing advisory support, start here."
         primaryCta={ctas.assessment}

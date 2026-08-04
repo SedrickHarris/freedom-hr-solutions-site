@@ -152,6 +152,10 @@ export default function WhoWeHelpHubPage() {
 
       <Hero
         eyebrow="Who we help"
+        backgroundImage={{
+          src: "/images/heroes/freedom-hr-solutions-who-we-help-audience-strategy-roundtable-hero.webp",
+          alt: "Roundtable discussion with business owners, HR teams, payroll teams, and benefits administrators",
+        }}
         title="HR, Payroll, Benefits, and Compliance Support for the Teams That Keep Businesses Running"
         description="We organize our help around the people and businesses who need it, by role, by company type, and by industry, so you can quickly see how we support your situation."
         primaryCta={ctas.assessment}

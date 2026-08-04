@@ -57,6 +57,7 @@ export function AudienceServicePageTemplate({ page }: { page: AudienceServicePag
         description={page.summary}
         primaryCta={page.primaryCta ?? ctas.assessment}
         secondaryCta={page.secondaryCta ?? ctas.consultation}
+        backgroundImage={page.heroImage}
       />
 
       <TrustBar />

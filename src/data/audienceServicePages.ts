@@ -4,6 +4,10 @@ export const audienceServicePages: AudienceServicePage[] = [
   {
     audienceSlug: "small-businesses",
     serviceSlug: "hr-compliance",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-hr-compliance-hub-hero.webp",
+      alt: "Consultant presenting HR compliance findings to a small business team",
+    },
     primaryServiceDataSlug: "compliance-support",
     hubSlug: "hr-compliance",
     title: "HR Compliance Support for Small Businesses",
@@ -101,6 +105,10 @@ export const audienceServicePages: AudienceServicePage[] = [
   {
     audienceSlug: "small-businesses",
     serviceSlug: "payroll-benefits-support",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-payroll-benefits-hr-systems-hub-hero.webp",
+      alt: "Payroll and benefits specialists working across HR system dashboards",
+    },
     primaryServiceDataSlug: "payroll-benefits-hr-management",
     hubSlug: "payroll-benefits-hr-systems",
     title: "Payroll and Benefits Support for Small Businesses",
@@ -198,6 +206,10 @@ export const audienceServicePages: AudienceServicePage[] = [
   {
     audienceSlug: "small-businesses",
     serviceSlug: "employee-handbooks",
+    heroImage: {
+      src: "/images/services/freedom-hr-solutions-employee-handbook-creation-management-service-hero.webp",
+      alt: "HR consultant marking up an employee handbook draft",
+    },
     primaryServiceDataSlug: "employee-handbook-creation-management",
     hubSlug: "hr-compliance",
     title: "Employee Handbook Creation and Review for Small Businesses",

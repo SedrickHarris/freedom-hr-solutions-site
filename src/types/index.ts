@@ -189,6 +189,12 @@ export interface AudienceServicePage {
   faqs: Faq[];
   primaryCta?: Cta;
   secondaryCta?: Cta;
+  /** Optional full-bleed hero background image for the page.
+      Falls back to gradient. */
+  heroImage?: {
+    src: string;
+    alt: string;
+  };
 }
 
 export interface Location {
@@ -219,6 +225,12 @@ export interface BlogCategory {
   slug: string;
   title: string;
   description: string;
+  /** Optional full-bleed hero background image for the category page.
+      Falls back to gradient. */
+  heroImage?: {
+    src: string;
+    alt: string;
+  };
 }
 
 export interface BlogSection {

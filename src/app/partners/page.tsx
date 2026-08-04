@@ -83,6 +83,10 @@ export default function PartnersHubPage() {
 
       <Hero
         eyebrow="Partners and platform support"
+        backgroundImage={{
+          src: "/images/heroes/freedom-hr-solutions-hr-partner-ecosystem-strategy-table-hero.webp",
+          alt: "Consultants mapping an HR, payroll, and benefits partner ecosystem",
+        }}
         title="HR, Payroll, Benefits, and Consulting Partners"
         description="Freedom HR Solutions works alongside HR platforms, payroll systems, benefits carriers, and trusted business partners to help companies in Nevada and nationwide build and maintain stronger HR and workforce operations."
         primaryCta={ctas.systemReview}

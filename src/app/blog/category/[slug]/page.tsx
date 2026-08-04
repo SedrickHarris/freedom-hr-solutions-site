@@ -43,7 +43,12 @@ export default async function BlogCategoryPage({ params }: { params: Params }) {
         ]}
       />
 
-      <Hero eyebrow="Blog category" title={category.title} description={category.description} />
+      <Hero
+        eyebrow="Blog category"
+        title={category.title}
+        description={category.description}
+        backgroundImage={category.heroImage}
+      />
 
       <Section>
         {posts.length > 0 ? (

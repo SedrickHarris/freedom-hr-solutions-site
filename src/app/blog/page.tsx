@@ -44,6 +44,10 @@ export default function BlogHubPage() {
 
       <Hero
         eyebrow="Blog"
+        backgroundImage={{
+          src: "/images/heroes/freedom-hr-solutions-hr-knowledge-editorial-desk-blog-hero.webp",
+          alt: "Editorial desk where HR compliance, payroll, and benefits articles are researched",
+        }}
         title="HR Compliance, Payroll, and Benefits Articles for Employers"
         description="Practical, plain-language articles to help you manage HR compliance, ACA reporting, payroll systems, benefits administration, HR technology, and workforce processes with more confidence."
         primaryCta={ctas.assessment}

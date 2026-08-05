@@ -13,13 +13,13 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-30 border-b border-border-soft bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/80">
-      <div className="mx-auto flex h-26 max-w-6xl items-center justify-between gap-4 px-5 sm:px-6 lg:h-28 lg:px-8">
+      <div className="mx-auto flex h-26 max-w-6xl items-center justify-between gap-3 px-5 sm:px-6 lg:h-28 lg:px-4">
         <Link href="/" className="flex items-center" aria-label={`${"Freedom HR Solutions"} home`}>
           <Logo />
         </Link>
 
         <nav aria-label="Primary" className="hidden lg:block">
-          <ul className="flex items-center gap-1">
+          <ul className="flex items-center gap-0.5">
             {headerNav.map((link) => {
               const hasChildren = link.children && link.children.length > 0;
               if (!hasChildren) {
@@ -27,7 +27,7 @@ export function Header() {
                   <li key={link.label}>
                     <Link
                       href={link.href}
-                      className="rounded-lg px-3 py-2 text-sm font-medium text-ink-soft transition-colors hover:text-brand-700"
+                      className="whitespace-nowrap rounded-lg px-2 py-2 text-sm font-medium text-ink-soft transition-colors hover:text-brand-700"
                     >
                       {link.label}
                     </Link>
@@ -38,7 +38,7 @@ export function Header() {
                 <li key={link.label} className="group relative">
                   <Link
                     href={link.href}
-                    className="flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-medium text-ink-soft transition-colors hover:text-brand-700"
+                    className="flex items-center gap-1 whitespace-nowrap rounded-lg px-2 py-2 text-sm font-medium text-ink-soft transition-colors hover:text-brand-700"
                   >
                     {link.label}
                     <svg
@@ -59,12 +59,12 @@ export function Header() {
                     </svg>
                   </Link>
                   <div className="invisible absolute left-0 top-full pt-2 opacity-0 transition-all duration-150 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
-                    <ul className="w-64 rounded-xl border border-border bg-white p-2 shadow-lg shadow-ink/5">
+                    <ul className="w-max min-w-64 rounded-xl border border-border bg-white p-2 shadow-lg shadow-ink/5">
                       {link.children!.map((child) => (
                         <li key={child.href}>
                           <Link
                             href={child.href}
-                            className="block rounded-lg px-3 py-2 text-sm text-body transition-colors hover:bg-muted hover:text-brand-700"
+                            className="block whitespace-nowrap rounded-lg px-3 py-2 text-sm text-body transition-colors hover:bg-muted hover:text-brand-700"
                           >
                             {child.label}
                           </Link>
@@ -79,7 +79,12 @@ export function Header() {
         </nav>
 
         <div className="hidden items-center gap-3 lg:flex">
-          <Button href={primaryCta.href} variant="primary" size="sm">
+          <Button
+            href={primaryCta.href}
+            variant="primary"
+            size="sm"
+            className="whitespace-nowrap text-center"
+          >
             {primaryCta.label}
           </Button>
         </div>

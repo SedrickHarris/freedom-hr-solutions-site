@@ -374,7 +374,7 @@ export const blogPosts: BlogPost[] = [
           "Freedom HR Solutions helps employers set up, test, communicate, and reconcile open enrollment so the season is less stressful for everyone involved. Benefits administrators can see how we support this specifically on our [open enrollment setup for benefits administrators](/who-we-help/benefits-administrators/open-enrollment-setup/) page, and ongoing [benefits administration support](/services/benefits-administration-support/) covers the work between enrollment seasons too.",
         ],
         bullets: [
-          "Reconcile elections against payroll deductions to catch mismatches before they compound over multiple pay periods.",
+          "[Reconcile elections against payroll deductions](/services/payroll-benefits-hr-management/) to catch mismatches before they compound over multiple pay periods.",
           "Confirm data flowed correctly to carriers and systems, since a silent sync failure is often invisible until a claim is denied.",
           "Document any issues and fixes for next year so the same problem doesn't repeat every enrollment season.",
         ],

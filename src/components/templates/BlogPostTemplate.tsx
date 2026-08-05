@@ -15,19 +15,20 @@ import { blogPath, blogCategoryPath } from "@/lib/routes";
 
 /**
  * Parses a controlled subset of markdown link syntax — [text](/path/) — inside a
- * paragraph string. Internal paths only. This is intentionally not a general markdown
- * renderer: no external URLs, no other markdown syntax, no HTML injection.
+ * text string. Internal paths only. Not a general markdown renderer: no external
+ * URLs, no other markdown syntax, no HTML injection. Used for both paragraphs and
+ * bullets in this template.
  */
-function renderParagraphWithLinks(paragraph: string, keyPrefix: string) {
+function renderParagraphWithLinks(text: string, keyPrefix: string) {
   const linkPattern = /\[([^\]]+)\]\((\/[^)]+)\)/g;
   const parts: React.ReactNode[] = [];
   let lastIndex = 0;
   let match: RegExpExecArray | null;
   let matchIndex = 0;
 
-  while ((match = linkPattern.exec(paragraph)) !== null) {
+  while ((match = linkPattern.exec(text)) !== null) {
     if (match.index > lastIndex) {
-      parts.push(paragraph.slice(lastIndex, match.index));
+      parts.push(text.slice(lastIndex, match.index));
     }
     parts.push(
       <Link
@@ -42,8 +43,8 @@ function renderParagraphWithLinks(paragraph: string, keyPrefix: string) {
     matchIndex += 1;
   }
 
-  if (lastIndex < paragraph.length) {
-    parts.push(paragraph.slice(lastIndex));
+  if (lastIndex < text.length) {
+    parts.push(text.slice(lastIndex));
   }
 
   return parts;
@@ -87,16 +88,16 @@ export function BlogPostTemplate({ post }: { post: BlogPost }) {
               <div className="mt-3 space-y-4">
                 {section.paragraphs.map((paragraph, index) => (
                   <p key={index} className="leading-relaxed text-body">
-                    {renderParagraphWithLinks(paragraph, `${section.heading}-${index}`)}
+                    {renderParagraphWithLinks(paragraph, `${section.heading}-p${index}`)}
                   </p>
                 ))}
               </div>
               {section.bullets && (
                 <ul className="mt-4 space-y-2.5">
-                  {section.bullets.map((bullet) => (
+                  {section.bullets.map((bullet, bulletIndex) => (
                     <li key={bullet} className="flex items-start gap-3 text-body">
                       <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-500" aria-hidden />
-                      {bullet}
+                      <span>{renderParagraphWithLinks(bullet, `${section.heading}-b${bulletIndex}`)}</span>
                     </li>
                   ))}
                 </ul>

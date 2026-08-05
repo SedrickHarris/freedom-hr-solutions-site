@@ -218,48 +218,91 @@ export const blogPosts: BlogPost[] = [
     },
     published: true,
     datePublished: "2026-06-19",
+    dateModified: "2026-08-04",
     primaryServiceSlug: "compliance-support",
     hubSlug: "hr-compliance",
     relatedPostSlugs: ["what-is-aca-reporting", "open-enrollment-planning-checklist"],
+    cta: {
+      primary: { label: "Request HR Compliance Review", href: "/request-assessment/" },
+    },
     body: [
       {
-        heading: "Why small businesses face hidden HR risk",
-        paragraphs: [
-          "Small businesses often handle HR alongside everything else. That is normal, but it means policies and documentation can quietly fall behind as the company grows.",
-          "A simple checklist helps you see where the gaps are before they create real problems.",
-        ],
-      },
-      {
-        heading: "Policies and documentation",
-        paragraphs: ["Start with the foundation. Clear, current documentation supports consistency and makes reviews far less stressful."],
+        heading: "Key Takeaways",
+        paragraphs: ["A quick summary before the full checklist below."],
         bullets: [
-          "Confirm you have a current employee handbook.",
-          "Review policies so they match how the business actually operates.",
-          "Make sure acknowledgments are collected and stored.",
-          "Check that employee records are complete and organized.",
+          "Small business HR risk usually hides in outdated policies and inconsistent documentation, not big obvious mistakes.",
+          "A current employee handbook and organized personnel records are the foundation of a defensible HR setup.",
+          "Payroll classification and benefits eligibility errors are common and often go unnoticed until an audit or claim surfaces them.",
+          "If several checklist items raise questions, that's useful information, not a failing grade.",
+          "A structured risk assessment turns this checklist into a prioritized action plan.",
         ],
       },
       {
-        heading: "Payroll and benefits",
-        paragraphs: ["Payroll and benefits are where small errors become visible quickly. A periodic review keeps them accurate."],
-        bullets: [
-          "Verify employee classifications are reviewed.",
-          "Confirm payroll configurations match current pay practices.",
-          "Check benefits eligibility and enrollment data for consistency.",
-          "Review whether ACA reporting responsibilities may apply.",
-        ],
-      },
-      {
-        heading: "Putting it together",
+        heading: "Why do small businesses face hidden HR risk?",
         paragraphs: [
-          "If several items on this checklist raise questions, that is useful information. It tells you where to focus first.",
-          "An HR MRI Risk Assessment can turn this checklist into a prioritized plan. Freedom HR Solutions helps small businesses identify gaps and improve their HR foundation without building a full internal HR department.",
+          "Small businesses often handle HR alongside everything else, payroll, hiring, customer service, and operations all competing for the same hours. That's normal, but it means policies and documentation can quietly fall behind as the company grows.",
+          "The risk usually isn't one dramatic mistake. It's small, accumulated gaps: a handbook that hasn't been updated in years, a classification that was correct at hiring but never revisited, a benefits eligibility rule nobody re-checked after headcount changed. A simple checklist helps you see where those gaps are before they create a real problem.",
+        ],
+      },
+      {
+        heading: "Are your policies and documentation current?",
+        paragraphs: [
+          "Start with the foundation. Clear, current documentation supports consistency, protects the business, and makes any future review far less stressful. If your handbook has gone untouched for a while, our [employee handbook creation and management support](/services/employee-handbook-creation-management/) is built specifically to bring it current.",
+        ],
+        bullets: [
+          "Confirm you have a current employee handbook that reflects how the business actually operates today.",
+          "Review policies against actual practice, not just what was written when the company was smaller.",
+          "Make sure acknowledgments are collected, signed, and stored where you can find them.",
+          "Check that employee records are complete, organized, and consistently maintained across your team.",
+        ],
+      },
+      {
+        heading: "Are your payroll and benefits set up correctly?",
+        paragraphs: [
+          "Payroll and benefits are where small errors become visible quickly, to employees, to regulators, or both. A periodic review keeps them accurate before that happens. Our [payroll, benefits, and HR management support](/services/payroll-benefits-hr-management/) covers this as an ongoing service, not just a one-time cleanup.",
+        ],
+        bullets: [
+          "Verify employee classifications (exempt, non-exempt, contractor) are reviewed, not assumed from hire date.",
+          "Confirm payroll configurations match your current pay practices, especially after any policy change.",
+          "Check benefits eligibility and enrollment data for consistency across payroll and your benefits platform.",
+          "Review whether [ACA reporting responsibilities](/services/aca-reporting-consultant/) may apply to your business as you grow.",
+        ],
+      },
+      {
+        heading: "What should you do with this checklist?",
+        paragraphs: [
+          "If several items on this checklist raised questions, that's useful information. It tells you exactly where to focus first, rather than guessing.",
+          "An [HR MRI Risk Assessment](/services/hr-mri-risk-assessment/) turns this checklist into a prioritized, written plan covering policies, payroll, benefits, and documentation together, instead of reviewing each area in isolation.",
+          "Freedom HR Solutions helps small businesses identify gaps and improve their HR foundation without building a full internal HR department. See how we support [small businesses with HR compliance](/who-we-help/small-businesses/hr-compliance/) specifically, or explore [HR support for small businesses](/who-we-help/small-businesses/) more broadly.",
         ],
       },
     ],
     faqs: [
-      { question: "How often should we run through this checklist?", answer: "At least once a year, and after major changes such as significant growth or expanding into a new state." },
-      { question: "Do we need an HR department to act on this?", answer: "No. Many small businesses work through these items with outside support rather than a full internal HR team." },
+      {
+        question: "How often should we run through this checklist?",
+        answer:
+          "At least once a year, and again after any major change, significant growth, a new location, or expanding into a new state. Compliance requirements shift with headcount and footprint, so a static once-and-done review isn't enough.",
+      },
+      {
+        question: "Do we need an HR department to act on this?",
+        answer:
+          "No. Many small businesses work through these items with outside support rather than building a full internal HR team. That's exactly the gap an outside HR consulting relationship is meant to fill.",
+      },
+      {
+        question: "What's the difference between this checklist and a formal risk assessment?",
+        answer:
+          "This checklist helps you spot where questions exist. An HR MRI Risk Assessment goes further, reviewing your actual policies, payroll configuration, and documentation in detail and giving you a prioritized, written plan for what to address first.",
+      },
+      {
+        question: "We're a very small team. Does this still apply to us?",
+        answer:
+          "Yes. Documentation and payroll accuracy matter regardless of size, and gaps are often easier to fix while the team is still small than after the business has grown around them.",
+      },
+      {
+        question: "What happens if the checklist surfaces a real gap?",
+        answer:
+          "That's the point of running it early. Most gaps are straightforward to correct once identified, updating a policy, correcting a classification, or reorganizing records. The risk comes from gaps that go unnoticed, not from finding them.",
+      },
     ],
   },
   {

@@ -318,52 +318,94 @@ export const blogPosts: BlogPost[] = [
     },
     published: true,
     datePublished: "2026-06-19",
+    dateModified: "2026-08-04",
     primaryServiceSlug: "open-enrollment-setup",
     hubSlug: "support-service-continuity",
     relatedPostSlugs: ["what-is-aca-reporting", "hr-compliance-checklist-for-small-businesses"],
+    cta: {
+      primary: { label: "Request Open Enrollment Support", href: "/request-assessment/" },
+    },
     body: [
       {
-        heading: "Start earlier than you think",
+        heading: "Key Takeaways",
+        paragraphs: ["A quick summary before the full stage-by-stage checklist below."],
+        bullets: [
+          "Open enrollment goes smoother when setup, testing, and communication start well before the window opens, not during it.",
+          "The most overlooked step is post-enrollment reconciliation, confirming elections match payroll and carrier data.",
+          "Configuration issues discovered mid-enrollment are harder and more stressful to fix than issues caught in testing.",
+          "Clear, early employee communication reduces the volume of questions once the window opens.",
+          "Documenting issues and fixes each year makes the next enrollment season easier, not just this one.",
+        ],
+      },
+      {
+        heading: "When should open enrollment planning start?",
         paragraphs: [
-          "Open enrollment runs more smoothly when preparation starts well before the window opens. Rushing setup is where errors tend to creep in.",
-          "This checklist breaks preparation into clear stages so nothing important gets missed.",
+          "Open enrollment runs more smoothly when preparation starts well before the window opens. Rushing setup is where errors tend to creep in, a rate that wasn't updated, an eligibility rule that doesn't match this year's plan changes, a communication that goes out too late for employees to act on it.",
+          "This checklist breaks preparation into three stages, before, during, and after enrollment, so nothing important gets missed at any point in the process.",
         ],
       },
       {
-        heading: "Before enrollment opens",
-        paragraphs: ["Get the foundation right before employees ever log in."],
-        bullets: [
-          "Confirm plan options, rates, and eligibility rules.",
-          "Configure benefits plans in your system.",
-          "Test the employee enrollment experience end to end.",
-          "Prepare clear employee communication about options and deadlines.",
-        ],
-      },
-      {
-        heading: "During enrollment",
-        paragraphs: ["Stay close to the process so questions and issues are handled quickly."],
-        bullets: [
-          "Monitor enrollment progress and completion.",
-          "Provide a clear channel for employee questions.",
-          "Watch for configuration issues that affect elections.",
-        ],
-      },
-      {
-        heading: "After enrollment closes",
+        heading: "What needs to happen before enrollment opens?",
         paragraphs: [
-          "The work is not done when the window closes. Reconciliation keeps your data accurate going into the new plan year.",
-          "Freedom HR Solutions helps employers set up, test, communicate, and reconcile open enrollment so the season is less stressful for everyone involved.",
+          "Get the foundation right before employees ever log in. Most enrollment problems trace back to something that wasn't confirmed or tested at this stage. Our [open enrollment setup support](/services/open-enrollment-setup/) covers this stage specifically for employers who want it handled end to end.",
         ],
         bullets: [
-          "Reconcile elections against payroll deductions.",
-          "Confirm data flowed correctly to carriers and systems.",
-          "Document any issues and fixes for next year.",
+          "Confirm plan options, rates, and eligibility rules with your carriers before configuration begins.",
+          "Configure benefits plans in your system to match this year's actual plan changes, not last year's setup.",
+          "Test the employee enrollment experience end to end, including edge cases like dependents and life events.",
+          "Prepare clear employee communication about options, costs, and deadlines well ahead of the window opening.",
+        ],
+      },
+      {
+        heading: "What should you watch for while enrollment is open?",
+        paragraphs: [
+          "Stay close to the process so questions and configuration issues are handled quickly, before they affect elections or carry into the new plan year. HR teams managing this internally can see how we support [open enrollment for HR teams](/who-we-help/hr-teams/open-enrollment-support/) alongside their existing workload.",
+        ],
+        bullets: [
+          "Monitor enrollment progress and completion so gaps are visible before the window closes, not after.",
+          "Provide a clear channel for employee questions so issues get resolved instead of left unresolved at deadline.",
+          "Watch for configuration issues that affect elections, and if something surfaces, [technical issue resolution](/services/technical-issue-resolution/) support can address it quickly.",
+        ],
+      },
+      {
+        heading: "What happens after enrollment closes?",
+        paragraphs: [
+          "The work isn't done when the window closes. Reconciliation keeps your data accurate going into the new plan year, and it's the step most often skipped under time pressure.",
+          "Freedom HR Solutions helps employers set up, test, communicate, and reconcile open enrollment so the season is less stressful for everyone involved. Benefits administrators can see how we support this specifically on our [open enrollment setup for benefits administrators](/who-we-help/benefits-administrators/open-enrollment-setup/) page, and ongoing [benefits administration support](/services/benefits-administration-support/) covers the work between enrollment seasons too.",
+        ],
+        bullets: [
+          "Reconcile elections against payroll deductions to catch mismatches before they compound over multiple pay periods.",
+          "Confirm data flowed correctly to carriers and systems, since a silent sync failure is often invisible until a claim is denied.",
+          "Document any issues and fixes for next year so the same problem doesn't repeat every enrollment season.",
         ],
       },
     ],
     faqs: [
-      { question: "How early should open enrollment planning start?", answer: "Several weeks ahead is a good target so there is time to configure, test, and communicate before the window opens." },
-      { question: "What is the most overlooked step?", answer: "Post-enrollment reconciliation. Confirming elections against payroll and carrier data prevents problems in the new plan year." },
+      {
+        question: "How early should open enrollment planning start?",
+        answer:
+          "Several weeks ahead is a good general target, enough time to configure plans, test the employee experience, and communicate clearly before the window opens. Larger or multi-plan employers should start earlier.",
+      },
+      {
+        question: "What is the most overlooked step?",
+        answer:
+          "Post-enrollment reconciliation. Confirming elections against payroll deductions and carrier data prevents problems from carrying into the new plan year, but it's easy to skip once the window closes and attention moves elsewhere.",
+      },
+      {
+        question: "What's the biggest risk during the enrollment window itself?",
+        answer:
+          "Configuration issues that go unnoticed until an employee's election doesn't process correctly. Monitoring progress and keeping an open channel for questions while enrollment is live catches most of these before they become bigger problems.",
+      },
+      {
+        question: "Do we need to test the enrollment experience even if nothing changed this year?",
+        answer:
+          "Yes. Carrier-side changes, system updates, or even browser changes can affect the enrollment experience even when your plan design stayed the same. A quick end-to-end test before opening the window is worth the time.",
+      },
+      {
+        question: "How does this connect to ACA reporting?",
+        answer:
+          "Open enrollment data, especially coverage offers and eligibility, feeds directly into ACA reporting later in the year. Clean enrollment data now makes ACA reporting more accurate and less stressful when that filing season arrives.",
+      },
     ],
   },
 ];

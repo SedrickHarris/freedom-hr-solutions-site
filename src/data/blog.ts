@@ -127,42 +127,82 @@ export const blogPosts: BlogPost[] = [
     },
     published: true,
     datePublished: "2026-06-19",
+    dateModified: "2026-08-04",
     primaryServiceSlug: "aca-reporting-consultant",
     hubSlug: "aca-reporting-compliance",
     relatedPostSlugs: ["hr-compliance-checklist-for-small-businesses", "open-enrollment-planning-checklist"],
+    cta: {
+      primary: { label: "Request ACA Reporting Review", href: "/request-assessment/" },
+    },
     body: [
       {
-        heading: "ACA reporting in plain language",
-        paragraphs: [
-          "ACA reporting is the process employers use to report health coverage offers, employee eligibility, and coverage information to the IRS. It exists so the IRS can confirm whether applicable employers offered coverage that meets certain standards.",
-          "For many employers, the hardest part is not the concept. It is organizing accurate data across payroll, benefits, and HR systems so the filing reflects what actually happened during the year.",
+        heading: "Key Takeaways",
+        paragraphs: ["A quick summary before the full breakdown below."],
+        bullets: [
+          "ACA reporting means filing IRS Forms 1094-C and 1095-C to report employee health coverage offers.",
+          "It generally applies to Applicable Large Employers, those averaging 50 or more full-time and full-time-equivalent employees.",
+          "Accurate filings depend on clean, consistent data across payroll, benefits, and HR systems.",
+          "Deadlines are set annually by the IRS and should be confirmed each filing year, not assumed.",
+          "A short internal review before filing season catches most errors before they become IRS notices.",
         ],
       },
       {
-        heading: "Who needs to file",
+        heading: "What does ACA reporting actually mean?",
         paragraphs: [
-          "ACA reporting responsibilities generally apply to Applicable Large Employers. An Applicable Large Employer is, in general terms, an employer that averaged 50 or more full-time and full-time equivalent employees in the prior calendar year.",
-          "Because headcount can change throughout the year, it is worth reviewing your numbers rather than assuming. A short review can tell you whether you are likely an Applicable Large Employer and what that means for filing.",
+          "ACA reporting is the process employers use to report health coverage offers, employee eligibility, and coverage information to the IRS under the Affordable Care Act's employer mandate. It exists so the IRS can confirm whether applicable employers offered coverage that meets minimum value and affordability standards.",
+          "For most employers, the concept isn't the hard part, the data is. Accurate reporting means pulling consistent information across payroll, benefits enrollment, and HR systems for every month of the year, which is where errors tend to originate. Businesses managing this through our [payroll, benefits, and HR management support](/services/payroll-benefits-hr-management/) generally have an easier time keeping that data aligned in the first place.",
         ],
       },
       {
-        heading: "The forms involved",
+        heading: "Who is required to file ACA reports?",
         paragraphs: [
-          "ACA reporting typically involves IRS Forms 1094 and 1095. These forms report coverage information to the IRS and provide information to employees.",
-          "Accurate forms depend on clean underlying data, including coverage offers, eligibility, and enrollment details. When that data is scattered or inconsistent, errors become more likely.",
+          "ACA reporting responsibilities generally apply to Applicable Large Employers (ALEs), in general terms, an employer that averaged 50 or more full-time and full-time-equivalent employees during the prior calendar year.",
+          "Headcount can shift throughout the year, especially for growing or seasonal businesses, so ALE status shouldn't be assumed from last year's number. Our [Applicable Large Employer Review](/services/applicable-large-employer-review/) looks at your actual employee counts and tells you clearly whether ALE reporting requirements apply to your business.",
+          "Multi-state employers face an added layer of complexity here, since headcount, coverage offers, and eligibility rules can vary by location. If that describes your business, see how we support [multi-state employers with ACA reporting and compliance](/who-we-help/multi-state-employers/aca-reporting-compliance/).",
         ],
       },
       {
-        heading: "How to prepare",
+        heading: "What forms does ACA reporting require?",
         paragraphs: [
-          "Start by confirming your Applicable Large Employer status. Then organize your workforce, coverage, and eligibility data so it lines up across systems. Reviewing this information before filing is the most reliable way to reduce avoidable errors.",
-          "Freedom HR Solutions helps employers review requirements, organize data, prepare filing information, and respond if reporting issues come up. We do not provide legal advice or guarantee outcomes, but we help you approach reporting with a clear, organized process.",
+          "ACA reporting typically involves IRS Forms 1094-C and 1095-C. Form 1095-C reports coverage information for each full-time employee and is provided to both the employee and the IRS, while Form 1094-C is the transmittal summary filed with the IRS.",
+          "Accurate forms depend entirely on the underlying data, coverage offers, eligibility windows, and enrollment details, being correct and consistent across the year. When that data is scattered across systems or updated inconsistently, form errors become far more likely, which is what a broader [ACA Compliance Review](/services/aca-compliance-review/) is built to catch before filing.",
+        ],
+      },
+      {
+        heading: "How can employers prepare for ACA reporting?",
+        paragraphs: [
+          "Start by confirming your Applicable Large Employer status rather than assuming it. Then organize your workforce, coverage, and eligibility data so it lines up consistently across payroll, benefits, and HR systems well before your filing window opens.",
+          "If you're not sure where your ACA reporting risk actually sits, or whether it's part of a bigger picture, an [HR MRI Risk Assessment](/services/hr-mri-risk-assessment/) reviews ACA readiness alongside payroll, benefits, and documentation, and gives you a prioritized list of what to fix first.",
+          "Freedom HR Solutions helps employers review requirements, organize data, prepare filing information, and respond if reporting issues come up. We do not provide legal advice or guarantee outcomes, but we help you approach reporting with a clear, organized process. Benefits administrators specifically can see how we support that ongoing work on our [ACA reporting support for benefits administrators](/who-we-help/benefits-administrators/aca-reporting/) page.",
         ],
       },
     ],
     faqs: [
-      { question: "When are ACA forms typically due?", answer: "Deadlines are set by the IRS and can change year to year. Confirm current deadlines for the applicable tax year and plan your data review well ahead of them." },
-      { question: "What if we already received an IRS notice?", answer: "We help you understand the notice and organize a practical response. We do not provide legal advice or guarantee outcomes." },
+      {
+        question: "When are ACA forms typically due?",
+        answer:
+          "Deadlines are set by the IRS and can change year to year. Confirm current deadlines for the applicable tax year and plan your data review well ahead of them rather than waiting until the filing window opens.",
+      },
+      {
+        question: "What if we already received an IRS notice?",
+        answer:
+          "We help you understand the notice and organize a practical, well-documented response. We do not provide legal advice or guarantee outcomes, but disorganized data is often what turns a routine notice into a longer problem.",
+      },
+      {
+        question: "How do we know if we're an Applicable Large Employer?",
+        answer:
+          "ALE status is based on your average full-time and full-time-equivalent employee count in the prior calendar year, generally 50 or more. Because headcount changes, it's worth reviewing your actual numbers rather than assuming, our Applicable Large Employer Review does exactly that.",
+      },
+      {
+        question: "Does ACA reporting apply the same way in every state?",
+        answer:
+          "The federal ACA reporting requirement itself doesn't vary by state, but some states layer on their own individual mandate reporting requirements. Multi-state employers should confirm requirements in every state where they have employees, not just their headquarters state.",
+      },
+      {
+        question: "What's the difference between ACA reporting and an ACA compliance review?",
+        answer:
+          "ACA reporting is the annual filing itself, Forms 1094-C and 1095-C. An ACA compliance review looks earlier in the process, checking whether your coverage offers, eligibility tracking, and data are set up correctly so the reporting that follows is accurate.",
+      },
     ],
   },
   {

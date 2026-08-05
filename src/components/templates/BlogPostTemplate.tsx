@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { BlogPost } from "@/types";
 import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
@@ -11,6 +12,42 @@ import { blogCategoriesBySlug } from "@/data/blog";
 import { serviceRefs, serviceHubRef, blogRefs } from "@/lib/links";
 import { articleSchema } from "@/lib/schema";
 import { blogPath, blogCategoryPath } from "@/lib/routes";
+
+/**
+ * Parses a controlled subset of markdown link syntax — [text](/path/) — inside a
+ * paragraph string. Internal paths only. This is intentionally not a general markdown
+ * renderer: no external URLs, no other markdown syntax, no HTML injection.
+ */
+function renderParagraphWithLinks(paragraph: string, keyPrefix: string) {
+  const linkPattern = /\[([^\]]+)\]\((\/[^)]+)\)/g;
+  const parts: React.ReactNode[] = [];
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+  let matchIndex = 0;
+
+  while ((match = linkPattern.exec(paragraph)) !== null) {
+    if (match.index > lastIndex) {
+      parts.push(paragraph.slice(lastIndex, match.index));
+    }
+    parts.push(
+      <Link
+        key={`${keyPrefix}-link-${matchIndex}`}
+        href={match[2]}
+        className="font-medium text-brand-700 underline decoration-brand-200 underline-offset-2 hover:text-brand-800"
+      >
+        {match[1]}
+      </Link>,
+    );
+    lastIndex = linkPattern.lastIndex;
+    matchIndex += 1;
+  }
+
+  if (lastIndex < paragraph.length) {
+    parts.push(paragraph.slice(lastIndex));
+  }
+
+  return parts;
+}
 
 export function BlogPostTemplate({ post }: { post: BlogPost }) {
   const category = blogCategoriesBySlug[post.categorySlug];
@@ -50,7 +87,7 @@ export function BlogPostTemplate({ post }: { post: BlogPost }) {
               <div className="mt-3 space-y-4">
                 {section.paragraphs.map((paragraph, index) => (
                   <p key={index} className="leading-relaxed text-body">
-                    {paragraph}
+                    {renderParagraphWithLinks(paragraph, `${section.heading}-${index}`)}
                   </p>
                 ))}
               </div>

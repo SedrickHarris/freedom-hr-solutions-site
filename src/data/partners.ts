@@ -587,28 +587,28 @@ export const partners: Partner[] = [
   },
   {
     slug: "pursuit-pathways",
-    name: "PursuitPathways",
+    name: "Pursuit Pathways",
     category: "Workplace violence defensibility partner",
     heroImage: {
       src: "/images/services/freedom-hr-solutions-hr-compliance-risk-review-table-hero.webp",
-      alt: "Employer team reviewing workplace violence prevention documentation alongside PursuitPathways support",
+      alt: "Employer team reviewing workplace violence prevention documentation alongside Pursuit Pathways support",
     },
     externalUrl: "https://www.pursuitpathways.com",
     contactName: "Dave Miller",
     meta: {
-      title: "PursuitPathways Workplace Violence Defensibility Partner | Freedom HR Solutions",
+      title: "Pursuit Pathways Workplace Violence Defensibility Partner | Freedom HR Solutions",
       description:
-        "Freedom HR Solutions works alongside PursuitPathways to help clients identify workplace violence preparedness gaps and build the documentation, plans, and training records needed for legal defensibility.",
+        "Freedom HR Solutions works alongside Pursuit Pathways to help clients identify workplace violence preparedness gaps and build the documentation, plans, and training records needed for legal defensibility.",
     },
     summary:
       "A workplace violence defensibility partnership that helps Freedom HR Solutions clients identify exposure gaps in planning, training, and documentation before those gaps are tested in a post-incident review.",
     overview:
-      "Freedom HR Solutions works alongside PursuitPathways to support clients who need to address workplace violence preparedness as part of a broader HR and compliance foundation. Dave Miller leads PursuitPathways, a workplace violence defensibility platform that helps organizations identify exposure across planning, training, and documentation, and build the site-specific systems needed to demonstrate preparedness under legal and regulatory scrutiny. For Freedom HR Solutions clients who surface Emergency Action Plan gaps, incomplete workplace violence policies, or unvalidated training records during an HR review, PursuitPathways provides a structured path to close those gaps. Freedom HR Solutions handles the HR, payroll, benefits, and compliance foundation. PursuitPathways handles the workplace violence defensibility layer. Both firms operate independently and collaborate on behalf of shared clients.",
+      "Freedom HR Solutions works alongside Pursuit Pathways to support clients who need to address workplace violence preparedness as part of a broader HR and compliance foundation. Dave Miller leads Pursuit Pathways, a workplace violence defensibility platform that helps organizations identify exposure across planning, training, and documentation, and build the site-specific systems needed to demonstrate preparedness under legal and regulatory scrutiny. For Freedom HR Solutions clients who surface Emergency Action Plan gaps, incomplete workplace violence policies, or unvalidated training records during an HR review, Pursuit Pathways provides a structured path to close those gaps. Freedom HR Solutions handles the HR, payroll, benefits, and compliance foundation. Pursuit Pathways handles the workplace violence defensibility layer. Both firms operate independently and collaborate on behalf of shared clients.",
     supportAreas: [
       {
         title: "Liability exposure identification",
         description:
-          "PursuitPathways runs a Liability Exposure Scan that evaluates an organization's planning, training, documentation, and response readiness gaps, producing a profile that reflects the same structure used to evaluate organizations after a workplace incident occurs.",
+          "Pursuit Pathways runs a Liability Exposure Scan that evaluates an organization's planning, training, documentation, and response readiness gaps, producing a profile that reflects the same structure used to evaluate organizations after a workplace incident occurs.",
       },
       {
         title: "Defensibility system structuring",
@@ -634,29 +634,29 @@ export const partners: Partner[] = [
     ],
     faqs: [
       {
-        question: "What is the relationship between Freedom HR Solutions and PursuitPathways?",
+        question: "What is the relationship between Freedom HR Solutions and Pursuit Pathways?",
         answer:
-          "Freedom HR Solutions and PursuitPathways are independent firms that collaborate to support shared clients. Freedom HR Solutions provides HR, payroll, benefits, and compliance support. PursuitPathways provides workplace violence defensibility systems, including exposure scanning, site-specific planning, and validated training documentation.",
+          "Freedom HR Solutions and Pursuit Pathways are independent firms that collaborate to support shared clients. Freedom HR Solutions provides HR, payroll, benefits, and compliance support. Pursuit Pathways provides workplace violence defensibility systems, including exposure scanning, site-specific planning, and validated training documentation.",
       },
       {
-        question: "Who leads PursuitPathways?",
+        question: "Who leads Pursuit Pathways?",
         answer:
-          "Dave Miller leads PursuitPathways, a workplace violence defensibility platform that helps organizations identify preparedness gaps and build the documentation, plans, and training records needed to demonstrate defensibility under legal and regulatory scrutiny.",
+          "Dave Miller leads Pursuit Pathways, a workplace violence defensibility platform that helps organizations identify preparedness gaps and build the documentation, plans, and training records needed to demonstrate defensibility under legal and regulatory scrutiny.",
       },
       {
-        question: "What does PursuitPathways help organizations with?",
+        question: "What does Pursuit Pathways help organizations with?",
         answer:
-          "PursuitPathways helps organizations identify exposure across workplace violence planning, training, and documentation, and build site-specific systems that hold up under post-incident review. Their platform covers liability exposure scanning, defensibility structuring, and training validation.",
+          "Pursuit Pathways helps organizations identify exposure across workplace violence planning, training, and documentation, and build site-specific systems that hold up under post-incident review. Their platform covers liability exposure scanning, defensibility structuring, and training validation.",
       },
       {
-        question: "How does Freedom HR Solutions decide when to refer a client to PursuitPathways?",
+        question: "How does Freedom HR Solutions decide when to refer a client to Pursuit Pathways?",
         answer:
-          "When a Freedom HR Solutions client surfaces gaps in workplace violence policies, Emergency Action Plans, or training documentation during an HR review, PursuitPathways may be a relevant next step. We do not require clients to engage any partner firm.",
+          "When a Freedom HR Solutions client surfaces gaps in workplace violence policies, Emergency Action Plans, or training documentation during an HR review, Pursuit Pathways may be a relevant next step. We do not require clients to engage any partner firm.",
       },
       {
         question: "Does Freedom HR Solutions provide workplace violence training or defensibility services?",
         answer:
-          "No. Freedom HR Solutions provides HR, payroll, benefits, and compliance support. Workplace violence defensibility planning, exposure scanning, and training validation are PursuitPathways' scope. We refer clients when that need surfaces.",
+          "No. Freedom HR Solutions provides HR, payroll, benefits, and compliance support. Workplace violence defensibility planning, exposure scanning, and training validation are Pursuit Pathways' scope. We refer clients when that need surfaces.",
       },
     ],
   },

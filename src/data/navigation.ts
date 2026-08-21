@@ -29,7 +29,7 @@ export const headerNav: NavLink[] = [
       { label: "Champion Insurance", href: "/partners/champion-insurance/" },
       { label: "Champion Group Insurance", href: "/partners/champion-group-insurance/" },
       { label: "Haniel Consulting", href: "/partners/haniel-consulting/" },
-      { label: "PursuitPathways", href: "/partners/pursuit-pathways/" },
+      { label: "Pursuit Pathways", href: "/partners/pursuit-pathways/" },
     ],
   },
   {

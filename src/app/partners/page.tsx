@@ -62,7 +62,7 @@ const partnersFaqs = [
   {
     question: "How does Freedom HR Solutions work with its consulting and insurance partners?",
     answer:
-      "We collaborate with Haniel Consulting, PursuitPathways, and Champion Insurance as independent firms that serve clients alongside us when the scope of a client's needs extends beyond HR, payroll, and benefits. Each firm operates independently and we do not share fees, commissions, or endorsements unless confirmed.",
+      "We collaborate with Haniel Consulting, Pursuit Pathways, and Champion Insurance as independent firms that serve clients alongside us when the scope of a client's needs extends beyond HR, payroll, and benefits. Each firm operates independently and we do not share fees, commissions, or endorsements unless confirmed.",
   },
   {
     question: "Does Freedom HR Solutions support businesses in Nevada and nationwide?",

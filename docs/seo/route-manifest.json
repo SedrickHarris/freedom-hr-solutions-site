@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-07-02T16:38:13.207Z",
-  "routeCount": 20,
+  "generatedAt": "2026-07-13T16:05:52.741Z",
+  "routeCount": 50,
   "routes": [
     {
       "route": "/",
@@ -36,7 +36,7 @@
       "sourceFile": "src/app/about/page.tsx",
       "routerType": "app",
       "possibleTitles": [
-        "About Freedom HR Solutions | HR, Payroll, Benefits, and Compliance Support",
+        "About Freedom HR Solutions | HR Consulting Firm, Las Vegas and Nationwide",
         "Service",
         "Accountability",
         "Integrity",
@@ -46,24 +46,37 @@
       ],
       "possibleH1s": [],
       "possibleH2s": [],
-      "internalHrefs": [],
+      "internalHrefs": [
+        "/locations/las-vegas-nv/",
+        "/locations/henderson-nv/",
+        "/locations/north-las-vegas-nv/"
+      ],
       "schemaTypeHints": [
         "Service"
       ],
-      "wordEstimate": 11
+      "wordEstimate": 345
     },
     {
       "route": "/blog",
       "sourceFile": "src/app/blog/page.tsx",
       "routerType": "app",
       "possibleTitles": [
-        "HR, Payroll, Benefits, and Compliance Blog | Freedom HR Solutions"
+        "HR Compliance and Consulting Blog | Freedom HR Solutions"
       ],
       "possibleH1s": [],
       "possibleH2s": [],
-      "internalHrefs": [],
-      "schemaTypeHints": [],
-      "wordEstimate": 9
+      "internalHrefs": [
+        "/services/compliance-support/",
+        "/services/aca-reporting-consultant/",
+        "/services/payroll-benefits-hr-management/",
+        "/services/hr-technology-automation/",
+        "/faqs/"
+      ],
+      "schemaTypeHints": [
+        "Blog",
+        "Organization"
+      ],
+      "wordEstimate": 153
     },
     {
       "route": "/blog/:slug",
@@ -94,39 +107,46 @@
       "sourceFile": "src/app/contact/page.tsx",
       "routerType": "app",
       "possibleTitles": [
-        "Contact Freedom HR Solutions | HR, Payroll, Benefits, and Compliance Support"
+        "Contact Freedom HR Solutions | HR Consulting Support, Las Vegas and Nationwide"
       ],
       "possibleH1s": [],
       "possibleH2s": [],
       "internalHrefs": [],
       "schemaTypeHints": [],
-      "wordEstimate": 67
+      "wordEstimate": 80
     },
     {
       "route": "/faqs",
       "sourceFile": "src/app/faqs/page.tsx",
       "routerType": "app",
       "possibleTitles": [
-        "FAQs | Freedom HR Solutions"
+        "HR Compliance and HR Consulting FAQs | Freedom HR Solutions"
       ],
       "possibleH1s": [],
       "possibleH2s": [],
       "internalHrefs": [],
       "schemaTypeHints": [],
-      "wordEstimate": 9
+      "wordEstimate": 95
     },
     {
       "route": "/locations",
       "sourceFile": "src/app/locations/page.tsx",
       "routerType": "app",
       "possibleTitles": [
-        "Locations Served | Freedom HR Solutions"
+        "HR Consulting Locations | Las Vegas, Nevada & Nationwide | Freedom HR Solutions"
       ],
       "possibleH1s": [],
       "possibleH2s": [],
-      "internalHrefs": [],
-      "schemaTypeHints": [],
-      "wordEstimate": 14
+      "internalHrefs": [
+        "/services/compliance-support/",
+        "/services/aca-reporting-consultant/",
+        "/who-we-help/multi-state-employers/"
+      ],
+      "schemaTypeHints": [
+        "CollectionPage",
+        "Organization"
+      ],
+      "wordEstimate": 177
     },
     {
       "route": "/locations/:slug",
@@ -144,13 +164,20 @@
       "sourceFile": "src/app/partners/page.tsx",
       "routerType": "app",
       "possibleTitles": [
-        "HR, Payroll, Benefits, and HCM Platform Support | Freedom HR Solutions"
+        "HR Platform, Benefits, and Consulting Partners | Freedom HR Solutions"
       ],
       "possibleH1s": [],
       "possibleH2s": [],
-      "internalHrefs": [],
+      "internalHrefs": [
+        "/locations/las-vegas-nv/",
+        "/locations/nevada/",
+        "/locations/nationwide-hr-consulting/",
+        "/services/payroll-benefits-hr-management/",
+        "/services/system-setup-implementation/",
+        "/services/technical-issue-resolution/"
+      ],
       "schemaTypeHints": [],
-      "wordEstimate": 11
+      "wordEstimate": 111
     },
     {
       "route": "/partners/:slug",
@@ -207,24 +234,47 @@
       "possibleH2s": [
         "Request your HR MRI Assessment"
       ],
-      "internalHrefs": [],
-      "schemaTypeHints": [],
-      "wordEstimate": 39
+      "internalHrefs": [
+        "/services/compliance-support/",
+        "/services/aca-reporting-consultant/",
+        "/services/payroll-benefits-hr-management/",
+        "/services/employee-handbook-creation-management/",
+        "/services/hris-implementation/",
+        "/services/system-setup-implementation/"
+      ],
+      "schemaTypeHints": [
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "Service",
+        "ProfessionalService",
+        "Offer"
+      ],
+      "wordEstimate": 87
     },
     {
       "route": "/resources",
       "sourceFile": "src/app/resources/page.tsx",
       "routerType": "app",
       "possibleTitles": [
-        "HR, Payroll, Benefits, and Compliance Resources | Freedom HR Solutions"
+        "HR Compliance Checklists and Resources for Employers | Freedom HR Solutions"
       ],
       "possibleH1s": [],
       "possibleH2s": [],
       "internalHrefs": [
+        "/request-assessment/",
+        "/services/compliance-support/",
+        "/services/aca-reporting-consultant/",
+        "/services/payroll-benefits-hr-management/",
+        "/services/employee-handbook-creation-management/",
+        "/faqs/",
         "/blog/"
       ],
-      "schemaTypeHints": [],
-      "wordEstimate": 12
+      "schemaTypeHints": [
+        "CollectionPage",
+        "Organization"
+      ],
+      "wordEstimate": 103
     },
     {
       "route": "/services",
@@ -237,11 +287,17 @@
       "possibleH2s": [
         "Not sure which service you need?"
       ],
-      "internalHrefs": [],
+      "internalHrefs": [
+        "/request-assessment/",
+        "/who-we-help/",
+        "/partners/"
+      ],
       "schemaTypeHints": [
+        "CollectionPage",
+        "ProfessionalService",
         "Service"
       ],
-      "wordEstimate": 44
+      "wordEstimate": 83
     },
     {
       "route": "/services/:slug",
@@ -284,16 +340,30 @@
       "sourceFile": "src/app/who-we-help/page.tsx",
       "routerType": "app",
       "possibleTitles": [
-        "Who We Help | Freedom HR Solutions",
+        "Who We Help | HR, Payroll, Benefits, and Compliance Support | Freedom HR Solutions",
         "Role-based support",
         "Company-type support",
         "Industry support"
       ],
       "possibleH1s": [],
       "possibleH2s": [],
-      "internalHrefs": [],
-      "schemaTypeHints": [],
-      "wordEstimate": 15
+      "internalHrefs": [
+        "/who-we-help/business-owners/",
+        "/who-we-help/hr-teams/",
+        "/who-we-help/small-businesses/",
+        "/who-we-help/multi-state-employers/",
+        "/who-we-help/healthcare-companies/",
+        "/who-we-help/construction-companies/",
+        "/request-assessment/",
+        "/services/",
+        "/locations/",
+        "/locations/nationwide-hr-consulting/"
+      ],
+      "schemaTypeHints": [
+        "CollectionPage",
+        "ProfessionalService"
+      ],
+      "wordEstimate": 143
     },
     {
       "route": "/who-we-help/:slug",
@@ -305,6 +375,725 @@
       "internalHrefs": [],
       "schemaTypeHints": [],
       "wordEstimate": 35
+    },
+    {
+      "route": "/who-we-help/benefits-administrators/aca-reporting",
+      "sourceFile": "src/app/who-we-help/benefits-administrators/aca-reporting/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "ACA Reporting Support for Benefits Administrators | Freedom HR Solutions",
+        "Hours data is inconsistent across systems",
+        "Coverage offers are not tracked consistently through the year",
+        "Eligibility records do not match across HR and payroll platforms",
+        "Prior filings raised questions that were never fully resolved",
+        "ACA data and eligibility review",
+        "Hours-tracking process review",
+        "1094-C and 1095-C filing preparation support",
+        "ACA notice response support",
+        "ACA Reporting Consultant"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [],
+      "schemaTypeHints": [
+        "Service",
+        "Review"
+      ],
+      "wordEstimate": 327
+    },
+    {
+      "route": "/who-we-help/benefits-administrators/benefits-administration-support",
+      "sourceFile": "src/app/who-we-help/benefits-administrators/benefits-administration-support/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "Benefits Administration Support for Benefits Administrators | Freedom HR Solutions",
+        "Eligibility maintenance and updates",
+        "Mid-year plan changes and life events",
+        "Carrier data reconciliation",
+        "Benefits system and workflow support",
+        "Benefits Administration Support",
+        "Open Enrollment Setup",
+        "ACA Reporting Consultant",
+        "Technical Issue Resolution",
+        "Benefits Administrators"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [
+        "/services/benefits-administration-support/",
+        "/who-we-help/benefits-administrators/open-enrollment-setup/",
+        "/services/aca-reporting-consultant/",
+        "/request-assessment/"
+      ],
+      "schemaTypeHints": [
+        "Service",
+        "Review"
+      ],
+      "wordEstimate": 373
+    },
+    {
+      "route": "/who-we-help/benefits-administrators/champion-insurance",
+      "sourceFile": "src/app/who-we-help/benefits-administrators/champion-insurance/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "Medicare Transition Support for Benefits Administrators | Champion Insurance | Freedom HR Solutions",
+        "Employees ask Medicare questions HR is not licensed to answer",
+        "Medicare and employer group health plan coordination creates confusion",
+        "COBRA-to-Medicare transition timing is easy to get wrong",
+        "Benefits administrators need a trusted referral resource, not more Medicare responsibility",
+        "What Champion Insurance provides",
+        "What Freedom HR Solutions provides",
+        "When a referral makes sense",
+        "How both firms work together",
+        "Champion Insurance"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [],
+      "schemaTypeHints": [],
+      "wordEstimate": 406
+    },
+    {
+      "route": "/who-we-help/benefits-administrators/legalshield-benefits-support",
+      "sourceFile": "src/app/who-we-help/benefits-administrators/legalshield-benefits-support/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "LegalShield Benefits Administration Support for Benefits Administrators | Freedom HR Solutions",
+        "Payroll deduction setup is inconsistent or error-prone",
+        "Employees do not understand what LegalShield covers or how to use it",
+        "Open enrollment adds LegalShield coordination to an already compressed window",
+        "Mid-year changes and deduction adjustments are hard to track",
+        "Benefits setup coordination",
+        "Payroll deduction review and support",
+        "Open enrollment support",
+        "Ongoing administration and communication support",
+        "Benefits Administration Support"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [],
+      "schemaTypeHints": [],
+      "wordEstimate": 358
+    },
+    {
+      "route": "/who-we-help/benefits-administrators/open-enrollment-setup",
+      "sourceFile": "src/app/who-we-help/benefits-administrators/open-enrollment-setup/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "Open Enrollment Setup Support for Benefits Administrators | Freedom HR Solutions",
+        "Plan year configuration",
+        "Eligibility data verification",
+        "Employee communication preparation",
+        "System testing and QA",
+        "Open Enrollment Setup",
+        "Payroll, Benefits, and HR Management",
+        "ACA Reporting Consultant",
+        "Technical Issue Resolution",
+        "Benefits Administrators"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [
+        "/services/open-enrollment-setup/",
+        "/services/payroll-benefits-hr-management/",
+        "/services/aca-reporting-consultant/",
+        "/who-we-help/hr-teams/open-enrollment-support/",
+        "/request-assessment/"
+      ],
+      "schemaTypeHints": [
+        "Service",
+        "Review"
+      ],
+      "wordEstimate": 358
+    },
+    {
+      "route": "/who-we-help/growing-businesses/aca-reporting-compliance",
+      "sourceFile": "src/app/who-we-help/growing-businesses/aca-reporting-compliance/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "ACA Reporting Compliance for Growing Businesses | Freedom HR Solutions",
+        "Not sure if ACA reporting applies yet",
+        "Workforce data not organized for filing",
+        "No process for tracking ACA eligibility",
+        "Receiving an ACA notice without a clear response plan",
+        "ALE status review",
+        "Workforce and coverage data organization",
+        "ACA filing preparation support",
+        "ACA notice response support",
+        "ACA Reporting Consultant"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [],
+      "schemaTypeHints": [
+        "Review"
+      ],
+      "wordEstimate": 276
+    },
+    {
+      "route": "/who-we-help/growing-businesses/hr-system-implementation",
+      "sourceFile": "src/app/who-we-help/growing-businesses/hr-system-implementation/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "HR System Implementation for Growing Businesses | Freedom HR Solutions",
+        "Current system cannot handle the volume",
+        "Platform evaluation without a clear framework",
+        "A previous implementation that never worked correctly",
+        "Data spread across disconnected tools",
+        "No internal HRIS implementation experience",
+        "Go-live pressure creating payroll risk",
+        "Vendor Selection and Platform Evaluation",
+        "System Configuration",
+        "Data Migration"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [
+        "/partners/adp-consulting-support/",
+        "/partners/isolved-consulting-support/",
+        "/partners/bamboohr-consulting-support/",
+        "/partners/hibob-consulting-support/",
+        "/partners/customhcm-consulting-support/"
+      ],
+      "schemaTypeHints": [
+        "Review"
+      ],
+      "wordEstimate": 412
+    },
+    {
+      "route": "/who-we-help/growing-businesses/payroll-benefits-hr-management",
+      "sourceFile": "src/app/who-we-help/growing-businesses/payroll-benefits-hr-management/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "Payroll and Benefits HR Management for Growing Businesses | Freedom HR Solutions",
+        "Payroll errors that multiply with headcount",
+        "Benefits enrollment that gets harder to manage",
+        "HR and payroll systems not syncing correctly",
+        "No documented payroll or benefits process",
+        "Payroll accuracy review",
+        "Benefits enrollment and eligibility support",
+        "HR and payroll system reconciliation",
+        "Payroll and benefits process documentation",
+        "Payroll, Benefits, and HR Management"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [],
+      "schemaTypeHints": [
+        "Review"
+      ],
+      "wordEstimate": 250
+    },
+    {
+      "route": "/who-we-help/growing-businesses/process-automation",
+      "sourceFile": "src/app/who-we-help/growing-businesses/process-automation/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "HR Process Automation for Growing Businesses | Freedom HR Solutions",
+        "Manual workflows that break under volume",
+        "Data rekeyed across systems that do not connect",
+        "Onboarding and approval processes that slow everything down",
+        "No documentation of how processes actually work",
+        "HR workflow assessment",
+        "Process automation support",
+        "System connection and data flow",
+        "Workflow documentation",
+        "HR Technology and Automation"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [],
+      "schemaTypeHints": [
+        "Review"
+      ],
+      "wordEstimate": 311
+    },
+    {
+      "route": "/who-we-help/growing-businesses/system-audits",
+      "sourceFile": "src/app/who-we-help/growing-businesses/system-audits/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "HR System Audits for Growing Businesses | Freedom HR Solutions",
+        "Configuration that no longer fits",
+        "Recurring errors without a clear cause",
+        "Reporting that does not match reality",
+        "Integration and workflow gaps"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [
+        "/services/system-audits-improvements/",
+        "/services/technical-issue-resolution/",
+        "/services/reporting-data-insights/",
+        "/who-we-help/growing-businesses/hr-system-implementation/",
+        "/who-we-help/growing-businesses/payroll-benefits-hr-management/",
+        "/who-we-help/growing-businesses/",
+        "/request-assessment/"
+      ],
+      "schemaTypeHints": [
+        "Service",
+        "Review"
+      ],
+      "wordEstimate": 419
+    },
+    {
+      "route": "/who-we-help/hr-teams/open-enrollment-support",
+      "sourceFile": "src/app/who-we-help/hr-teams/open-enrollment-support/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "Open Enrollment Support for HR Teams | Freedom HR Solutions",
+        "Enrollment preparation competes with everything else",
+        "Benefits plan configuration errors caught too late",
+        "Employee communication that arrives too late or says too little",
+        "No structured testing before the window opens",
+        "Post-enrollment reconciliation that drags into the new plan year",
+        "One person carrying the entire enrollment project",
+        "Benefits Plan Configuration",
+        "System Testing and Quality Review",
+        "Employee Communication Support"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [],
+      "schemaTypeHints": [
+        "Service",
+        "BreadcrumbList",
+        "Review"
+      ],
+      "wordEstimate": 293
+    },
+    {
+      "route": "/who-we-help/hr-teams/reporting-data-insights",
+      "sourceFile": "src/app/who-we-help/hr-teams/reporting-data-insights/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "HR Reporting and Data Insights for HR Teams | Freedom HR Solutions",
+        "Reports require manual data assembly every time",
+        "Data inconsistency across HR and payroll systems",
+        "Leadership asks questions the current setup cannot answer",
+        "No defined HR KPIs or tracking structure",
+        "Reports that leadership does not trust",
+        "No one owns the reporting function",
+        "Report Configuration and Custom Builds",
+        "HR KPI Framework",
+        "Dashboard Builds for Leadership"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [],
+      "schemaTypeHints": [
+        "Service",
+        "BreadcrumbList",
+        "Review"
+      ],
+      "wordEstimate": 306
+    },
+    {
+      "route": "/who-we-help/hr-teams/system-implementation",
+      "sourceFile": "src/app/who-we-help/hr-teams/system-implementation/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "HR System Implementation Support for HR Teams | Freedom HR Solutions",
+        "Implementation project added to an already full workload",
+        "Vendor configuration templates that do not fit your business",
+        "Data migration done without enough validation",
+        "No internal resource with implementation experience",
+        "User adoption problems after go-live",
+        "Post-go-live issues that nobody has bandwidth to resolve",
+        "Configuration and Setup",
+        "Data Migration and Validation",
+        "Testing and Go-Live Readiness"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [
+        "/partners/adp-consulting-support/",
+        "/partners/isolved-consulting-support/",
+        "/partners/bamboohr-consulting-support/",
+        "/partners/hibob-consulting-support/",
+        "/partners/customhcm-consulting-support/"
+      ],
+      "schemaTypeHints": [
+        "Service",
+        "BreadcrumbList",
+        "Review"
+      ],
+      "wordEstimate": 374
+    },
+    {
+      "route": "/who-we-help/hr-teams/technical-support",
+      "sourceFile": "src/app/who-we-help/hr-teams/technical-support/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "HR System Technical Support for HR Teams | Freedom HR Solutions",
+        "Issues with no clear owner",
+        "Configuration drift over time",
+        "No internal technical escalation path",
+        "Post-implementation gaps",
+        "Troubleshooting and issue resolution",
+        "Configuration updates and maintenance",
+        "Proactive system monitoring",
+        "Platform-agnostic support",
+        "HR Teams"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [
+        "/services/ongoing-technical-support/"
+      ],
+      "schemaTypeHints": [
+        "Service"
+      ],
+      "wordEstimate": 224
+    },
+    {
+      "route": "/who-we-help/hr-teams/training-development",
+      "sourceFile": "src/app/who-we-help/hr-teams/training-development/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "Training and Development Programs for HR Teams | Freedom HR Solutions",
+        "Training is informal and inconsistent",
+        "New managers are promoted without support",
+        "Compliance training has no repeatable structure",
+        "Training depends on one person",
+        "Employee training program design",
+        "Manager and leadership development",
+        "Compliance training support",
+        "Training documentation and repeatability",
+        "HR Teams"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [
+        "/services/training-development-programs/",
+        "/services/talent-workforce-development/"
+      ],
+      "schemaTypeHints": [
+        "Service"
+      ],
+      "wordEstimate": 241
+    },
+    {
+      "route": "/who-we-help/multi-state-employers/aca-reporting-compliance",
+      "sourceFile": "src/app/who-we-help/multi-state-employers/aca-reporting-compliance/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "ACA Reporting for Multi-State Employers | Freedom HR Solutions",
+        "ALE status across all locations",
+        "Eligibility tracking for distributed workforces",
+        "Coverage data across multiple systems",
+        "1094-C and 1095-C preparation",
+        "ACA penalty notice response"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [
+        "/services/aca-reporting-consultant/",
+        "/who-we-help/multi-state-employers/",
+        "/who-we-help/multi-state-employers/payroll-compliance/",
+        "/who-we-help/multi-state-employers/employee-handbooks/",
+        "/who-we-help/multi-state-employers/workforce-compliance/",
+        "/request-assessment/"
+      ],
+      "schemaTypeHints": [
+        "Service",
+        "Review"
+      ],
+      "wordEstimate": 409
+    },
+    {
+      "route": "/who-we-help/multi-state-employers/employee-handbooks",
+      "sourceFile": "src/app/who-we-help/multi-state-employers/employee-handbooks/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "Multi-State Employee Handbook Support | Freedom HR Solutions",
+        "Custom Handbook Creation",
+        "State-Specific Addenda and Policy Sections",
+        "Leave Policy Alignment",
+        "Annual Review Process",
+        "Acknowledgment Tracking",
+        "Version Control"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [
+        "/who-we-help/multi-state-employers/",
+        "/who-we-help/multi-state-employers/workforce-compliance/",
+        "/who-we-help/multi-state-employers/aca-reporting-compliance/"
+      ],
+      "schemaTypeHints": [
+        "Service",
+        "Review"
+      ],
+      "wordEstimate": 370
+    },
+    {
+      "route": "/who-we-help/multi-state-employers/hr-system-setup",
+      "sourceFile": "src/app/who-we-help/multi-state-employers/hr-system-setup/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "HR System Setup for Multi-State Employers | Freedom HR Solutions",
+        "Multi-State Payroll Configuration",
+        "Benefits System Alignment",
+        "Employee Record Structure",
+        "HR Platform Setup and Configuration",
+        "Reporting Structure Across Locations",
+        "Ongoing System Support"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [
+        "/partners/adp-consulting-support/",
+        "/partners/isolved-consulting-support/",
+        "/partners/bamboohr-consulting-support/",
+        "/partners/hibob-consulting-support/",
+        "/partners/customhcm-consulting-support/",
+        "/who-we-help/multi-state-employers/",
+        "/who-we-help/multi-state-employers/employee-handbooks/",
+        "/who-we-help/multi-state-employers/aca-reporting-compliance/",
+        "/who-we-help/multi-state-employers/workforce-compliance/"
+      ],
+      "schemaTypeHints": [
+        "Service",
+        "Review"
+      ],
+      "wordEstimate": 418
+    },
+    {
+      "route": "/who-we-help/multi-state-employers/payroll-compliance",
+      "sourceFile": "src/app/who-we-help/multi-state-employers/payroll-compliance/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "Multi-State Payroll Compliance Support | Freedom HR Solutions",
+        "State payroll registrations and setup",
+        "Configuration inconsistencies across locations",
+        "Payroll errors that follow expansion",
+        "Reporting that does not reconcile across states"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [
+        "/who-we-help/multi-state-employers/",
+        "/services/payroll-benefits-hr-management/",
+        "/who-we-help/multi-state-employers/aca-reporting-compliance/",
+        "/who-we-help/multi-state-employers/employee-handbooks/",
+        "/who-we-help/multi-state-employers/workforce-compliance/",
+        "/request-assessment/"
+      ],
+      "schemaTypeHints": [
+        "Service",
+        "Review"
+      ],
+      "wordEstimate": 368
+    },
+    {
+      "route": "/who-we-help/multi-state-employers/workforce-compliance",
+      "sourceFile": "src/app/who-we-help/multi-state-employers/workforce-compliance/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "Workforce Compliance Support for Multi-State Employers | Freedom HR Solutions",
+        "Compliance Gap Review",
+        "Policy Consistency Across Locations",
+        "Documentation Standards",
+        "Acknowledgment Tracking",
+        "Ongoing Compliance Monitoring",
+        "New State Compliance Setup"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [
+        "/who-we-help/multi-state-employers/payroll-compliance/",
+        "/who-we-help/multi-state-employers/",
+        "/who-we-help/multi-state-employers/aca-reporting-compliance/",
+        "/who-we-help/multi-state-employers/employee-handbooks/",
+        "/who-we-help/multi-state-employers/hr-system-setup/"
+      ],
+      "schemaTypeHints": [
+        "Service",
+        "Review"
+      ],
+      "wordEstimate": 406
+    },
+    {
+      "route": "/who-we-help/payroll-teams/multi-state-payroll-support",
+      "sourceFile": "src/app/who-we-help/payroll-teams/multi-state-payroll-support/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "Multi-State Payroll Support for Payroll Teams | Freedom HR Solutions",
+        "State-specific setup gaps",
+        "Errors that vary by state",
+        "New states added without full configuration",
+        "Remote workforce payroll complexity",
+        "Payroll Teams",
+        "Multi-State Employers",
+        "HR Teams"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [],
+      "schemaTypeHints": [
+        "Service",
+        "BreadcrumbList",
+        "Review"
+      ],
+      "wordEstimate": 292
+    },
+    {
+      "route": "/who-we-help/payroll-teams/payroll-system-support",
+      "sourceFile": "src/app/who-we-help/payroll-teams/payroll-system-support/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "Payroll System Support for Payroll Teams | Freedom HR Solutions",
+        "Recurring errors without a clear root cause",
+        "System changes that break existing workflows",
+        "No internal escalation path",
+        "Configuration that no longer matches the business",
+        "Payroll configuration review and correction",
+        "Recurring error diagnosis and resolution",
+        "Workflow and process improvement",
+        "Platform-agnostic support",
+        "Payroll Teams"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [
+        "/partners/adp-consulting-support/",
+        "/partners/isolved-consulting-support/",
+        "/partners/bamboohr-consulting-support/",
+        "/services/payroll-benefits-hr-management/"
+      ],
+      "schemaTypeHints": [
+        "Service",
+        "Review"
+      ],
+      "wordEstimate": 274
+    },
+    {
+      "route": "/who-we-help/payroll-teams/reporting-data-insights",
+      "sourceFile": "src/app/who-we-help/payroll-teams/reporting-data-insights/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "Payroll Reporting and Data Insights for Payroll Teams | Freedom HR Solutions",
+        "Reports that take too long to build",
+        "Data that does not reconcile across systems",
+        "No clean cost-by-department visibility",
+        "Underlying data accuracy problems",
+        "Payroll Teams",
+        "HR Teams",
+        "Multi-State Employers"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [],
+      "schemaTypeHints": [
+        "Service",
+        "BreadcrumbList",
+        "Review"
+      ],
+      "wordEstimate": 271
+    },
+    {
+      "route": "/who-we-help/payroll-teams/system-audits",
+      "sourceFile": "src/app/who-we-help/payroll-teams/system-audits/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "Payroll System Audit Support for Payroll Teams | Freedom HR Solutions",
+        "Payroll configuration review",
+        "Deduction and withholding setup",
+        "Payroll data quality review",
+        "Workflow and integration gaps",
+        "System Audits and Improvements",
+        "Technical Issue Resolution",
+        "Reporting and Data Insights",
+        "Ongoing Technical Support",
+        "Payroll Teams"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [
+        "/services/system-audits-improvements/",
+        "/who-we-help/payroll-teams/payroll-system-support/",
+        "/who-we-help/payroll-teams/technical-issue-resolution/",
+        "/services/reporting-data-insights/",
+        "/request-assessment/"
+      ],
+      "schemaTypeHints": [
+        "Service",
+        "Review"
+      ],
+      "wordEstimate": 308
+    },
+    {
+      "route": "/who-we-help/payroll-teams/technical-issue-resolution",
+      "sourceFile": "src/app/who-we-help/payroll-teams/technical-issue-resolution/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "Payroll System Troubleshooting and Technical Issue Resolution | Freedom HR Solutions",
+        "Errors that come back every cycle",
+        "Deductions that do not calculate correctly",
+        "Data sync failures between systems",
+        "System updates that break workflows",
+        "Payroll Teams",
+        "HR Teams",
+        "Multi-State Employers"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [],
+      "schemaTypeHints": [
+        "Service",
+        "BreadcrumbList",
+        "Review"
+      ],
+      "wordEstimate": 274
+    },
+    {
+      "route": "/who-we-help/small-businesses/employee-handbooks",
+      "sourceFile": "src/app/who-we-help/small-businesses/employee-handbooks/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [],
+      "schemaTypeHints": [],
+      "wordEstimate": 16
+    },
+    {
+      "route": "/who-we-help/small-businesses/hr-compliance",
+      "sourceFile": "src/app/who-we-help/small-businesses/hr-compliance/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [],
+      "schemaTypeHints": [],
+      "wordEstimate": 20
+    },
+    {
+      "route": "/who-we-help/small-businesses/hr-mri-risk-assessment",
+      "sourceFile": "src/app/who-we-help/small-businesses/hr-mri-risk-assessment/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "HR Risk Assessment for Small Businesses | Freedom HR Solutions",
+        "Compliance gaps no one is tracking",
+        "Payroll configuration that was never reviewed",
+        "Handbook that has not been updated in years",
+        "I-9 and recordkeeping issues",
+        "ACA exposure from headcount growth",
+        "Informal HR practices that create risk",
+        "HR Policies and Documentation",
+        "Payroll Setup and Configuration",
+        "Benefits Administration"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [
+        "/request-assessment/"
+      ],
+      "schemaTypeHints": [
+        "Review"
+      ],
+      "wordEstimate": 298
     },
     {
       "route": "/who-we-help/small-businesses/hr-outsourcing",
@@ -329,6 +1118,47 @@
         "Organization"
       ],
       "wordEstimate": 131
+    },
+    {
+      "route": "/who-we-help/small-businesses/hr-technology-automation",
+      "sourceFile": "src/app/who-we-help/small-businesses/hr-technology-automation/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [
+        "HR Technology Support for Small Businesses | Freedom HR Solutions",
+        "System chosen under pressure, never fully configured",
+        "Manual workarounds replacing platform features",
+        "Payroll and HR data in disconnected tools",
+        "Reports that require manual assembly",
+        "No one internally who owns the technology",
+        "Implementation stalled or went live with gaps",
+        "System Selection and Evaluation",
+        "Setup, Configuration, and Data Migration",
+        "Payroll and HR System Integration"
+      ],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [
+        "/partners/adp-consulting-support/",
+        "/partners/isolved-consulting-support/",
+        "/partners/bamboohr-consulting-support/",
+        "/partners/hibob-consulting-support/",
+        "/partners/customhcm-consulting-support/"
+      ],
+      "schemaTypeHints": [
+        "Review"
+      ],
+      "wordEstimate": 290
+    },
+    {
+      "route": "/who-we-help/small-businesses/payroll-benefits-support",
+      "sourceFile": "src/app/who-we-help/small-businesses/payroll-benefits-support/page.tsx",
+      "routerType": "app",
+      "possibleTitles": [],
+      "possibleH1s": [],
+      "possibleH2s": [],
+      "internalHrefs": [],
+      "schemaTypeHints": [],
+      "wordEstimate": 16
     }
   ],
   "warnings": []

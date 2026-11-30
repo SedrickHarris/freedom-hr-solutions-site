@@ -52,7 +52,7 @@ Every page has unique metadata, a single H1, breadcrumbs, internal links, and JS
 
 ## Forms
 
-`ContactForm` and `AssessmentForm` are front-end only and route to `/thank-you/` on submit. They are structured for future CRM / webhook / GoHighLevel integration: set `NEXT_PUBLIC_LEAD_ENDPOINT` to POST submissions as JSON.
+`ContactForm` and `AssessmentForm` POST submissions as JSON (via `src/lib/forms.ts`) to GoHighLevel inbound webhooks, then route to `/thank-you/`. Set `NEXT_PUBLIC_CONTACT_ENDPOINT` and `NEXT_PUBLIC_ASSESSMENT_ENDPOINT` in Cloudflare Pages (build-time variables, so redeploy after changing them). `NEXT_PUBLIC_LEAD_ENDPOINT` is a single-endpoint fallback for both forms. With no endpoint set, submissions only route to `/thank-you/` and no lead is delivered. Do not commit webhook URLs.
 
 ## Brand Preservation Requirement
 
@@ -69,7 +69,7 @@ Exact brand hex codes are placeholders aligned to the red/white/blue/navy/gray s
 
 ## Before Launch
 
-Several values are placeholders. See **`docs/site-os/inputs/unresolved-items.md`** for the full list (contact details, production domain, form endpoint, logo asset, exact brand colors, approved privacy policy, business social links).
+Several values are placeholders. See **`docs/site-os/inputs/unresolved-items.md`** for the full list (contact details, production domain, logo asset, exact brand colors, approved privacy policy, business social links).
 
 ## Content Rules
 
